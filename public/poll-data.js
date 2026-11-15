@@ -6,7 +6,7 @@ window.COUPLE_POLL_DATA = [
     title: "What kind of date night sounds best this week?",
     description: "A quick date-night poll for couples deciding whether to stay in, go out, or make room for a little spontaneity.",
     intro: "Date night does not need to be elaborate to feel meaningful. This poll is a small prompt for noticing what kind of energy you both want this week.",
-    related: ["after-relationship-that-left-doubting-20261113", "unconditional-love-mean-20261111"],
+    related: ["habit-makes-relationship-feel-most-20261116", "after-relationship-that-left-doubting-20261113"],
     options: ["A cozy night at home", "An unplanned adventure", "A long dinner and good conversation", "A little of everything"]
   },
   {
@@ -16,7 +16,7 @@ window.COUPLE_POLL_DATA = [
     title: "What helps two people feel most connected?",
     description: "Vote on the everyday relationship habits that help couples feel close, understood, and emotionally present.",
     intro: "Connection can grow through grand gestures, but it is often shaped by ordinary moments. Use this poll to compare the small things that matter to you.",
-    related: ["after-relationship-that-left-doubting-20261113", "unconditional-love-mean-20261111"],
+    related: ["habit-makes-relationship-feel-most-20261116", "after-relationship-that-left-doubting-20261113"],
     options: ["Small acts of care", "Uninterrupted conversation", "Shared goals", "Laughing together"]
   },
   {
@@ -562,6 +562,26 @@ window.COUPLE_POLL_DATA = [
     intro: "Every long relationship passes through a season where the logistics are handled and the closeness is not. This poll asks what has brought the warmth back for you.",
     related: ["after-relationship-that-left-doubting-20261113", "date-night-mood"],
     options: ["One real conversation a week", "A shared new experience", "Physical affection without an agenda", "A planned night with no errands talk"]
+  },
+  {
+    id: "habit-makes-relationship-feel-most-20261116",
+    topic: "connection",
+    label: "Connection",
+    title: "Which habit makes your relationship feel most secure?",
+    description: "Vote on the everyday habit that makes love feel most secure, from quick repairs after conflict to being predictably there in small things.",
+    intro: "Secure relationships are not lucky; they are maintained. This poll asks which habit does the most to make your relationship feel like a safe base.",
+    related: ["after-breakup-someone-who-went-20261116", "date-night-mood"],
+    options: ["Reliable daily check-ins", "Repairing quickly after conflict", "Encouraging each other's independence", "Being predictable in small things"]
+  },
+  {
+    id: "after-breakup-someone-who-went-20261116",
+    topic: "relationships",
+    label: "Relationships",
+    title: "After a breakup with someone who went quiet, what do you find yourself wondering most?",
+    description: "Vote on the question that keeps circling after a breakup with someone who went quiet, and see how many others are stuck on the same wondering.",
+    intro: "When an emotionally distant partner ends a relationship, the silence can feel louder than the breakup itself. This poll asks which question keeps circling for you.",
+    related: ["habit-makes-relationship-feel-most-20261116", "date-night-mood"],
+    options: ["Do they miss me at all", "Why they went so quiet", "How to stop checking their socials", "How to trust the next person"]
   },
 ];
 
