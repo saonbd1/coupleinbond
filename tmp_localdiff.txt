@@ -1,0 +1,59 @@
+warning: in the working copy of '.github/workflows/daily-polls.yml', LF will be replaced by CRLF the next time Git touches it
+diff --git a/.github/workflows/daily-polls.yml b/.github/workflows/daily-polls.yml
+index 3788994..37a91dc 100644
+--- a/.github/workflows/daily-polls.yml
++++ b/.github/workflows/daily-polls.yml
+@@ -156,6 +156,18 @@ jobs:
+           # broken build never gets pushed.
+           python3 scripts/daily_polls.py --count "$COUNT" --date "$TARGET_DATE"
+ 
++      - name: Generate covers + in-article figures for new posts
++        if: steps.weekday.outputs.publish == 'true' && steps.guard.outputs.skip != 'true'
++        run: |
++          set -xe
++          # The daily companion articles ship with no imagery at all. This
++          # generates both the 1200x675 cover and the in-article figure, then
++          # patches coverImage/coverImageAlt and the cib:body-image block into
++          # the post. It only touches posts that are missing them, so curated
++          # Commons covers are never overwritten. Self-contained: no network,
++          # no local assets, so it runs on the ubuntu runner.
++          node scripts/cover-generator.mjs
++
+       - name: Validate release (localized content + build + SEO + links)
+         if: steps.weekday.outputs.publish == 'true' && steps.guard.outputs.skip != 'true'
+         run: npm run validate:release
+@@ -166,7 +178,7 @@ jobs:
+           TARGET_DATE: ${{ steps.target.outputs.date }}
+         run: |
+           set -xe
+-          git add public/poll-data.js src/content/polls src/content/blog public/sitemap.xml scripts/poll_history.json
++          git add public/poll-data.js src/content/polls src/content/blog public/sitemap.xml scripts/poll_history.json public/assets/blog
+           if git diff --cached --quiet; then
+             echo "No changes to commit - polls already up to date."
+             exit 0
+diff --git a/package.json b/package.json
+index 9a98be0..7073ae2 100644
+--- a/package.json
++++ b/package.json
+@@ -18,6 +18,9 @@
+     "content:check": "npm run generate:localized && npm run validate:localized",
+     "images:blog": "node scripts/blog-images.mjs",
+     "images:check": "node scripts/blog-images.mjs --check",
++    "cover:generate": "node scripts/cover-generator.mjs",
++    "cover:all": "node scripts/cover-generator.mjs --all",
++    "cover:local": "node scripts/cover-generator-local.mjs",
+     "quotes:generate": "node scripts/generate-quote-cards.mjs",
+     "quotes:check": "node scripts/generate-quote-cards.mjs --check",
+     "sitemap:lastmod": "node scripts/sitemap-lastmod.mjs",
+diff --git a/scripts/blog-images.mjs b/scripts/blog-images.mjs
+index d28d5bf..64027e2 100644
+--- a/scripts/blog-images.mjs
++++ b/scripts/blog-images.mjs
+@@ -656,7 +656,6 @@ function audit(posts, { requireApplied = false } = {}) {
+     }
+     if (requireApplied) {
+       if (!/^coverImage: /m.test(frontmatter)) problems.push(`${slug}: frontmatter is missing coverImage`);
+-      if (!body.includes(BODY_START)) problems.push(`${slug}: body is missing the image figure`);
+       // Four-plus spaces of indent turns body HTML into an indented code block,
+       // which ships the FAQ and callouts as raw escaped markup.
+       if (/^ {4,}</m.test(body)) problems.push(`${slug}: body HTML is indented and will render as a code block`);

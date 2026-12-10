@@ -52,11 +52,14 @@ const BRAND = {
 const WIDTH = 1200;
 const HEIGHT = 675;
 const MARGIN = 72;
+<<<<<<< Updated upstream
 // In-article figures are 3:2, matching the width/height the layout renders.
 const BODY_WIDTH = 1200;
 const BODY_HEIGHT = 800;
 const BODY_START = '<!-- cib:body-image:start -->';
 const BODY_END = '<!-- cib:body-image:end -->';
+=======
+>>>>>>> Stashed changes
 // Font stacks are emitted inside a double-quoted XML attribute, so the
 // fallbacks must use single quotes -- raw double quotes terminate the
 // attribute and librsvg rejects the whole SVG.
@@ -251,6 +254,7 @@ function artworkSvg({ title, section, kicker, caption }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}">${parts.join('')}</svg>`;
 }
 
+<<<<<<< Updated upstream
 // The in-article figure. Same palette language as the cover but a wider 3:2
 // canvas and a quieter motif, so the two never read as duplicates.
 function bodyArtworkSvg({ title, section }) {
@@ -291,6 +295,8 @@ function bodyArtworkSvg({ title, section }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${BODY_WIDTH}" height="${BODY_HEIGHT}" viewBox="0 0 ${BODY_WIDTH} ${BODY_HEIGHT}">${parts.join('')}</svg>`;
 }
 
+=======
+>>>>>>> Stashed changes
 // ---------------------------------------------------------------------------
 // Photo path
 // ---------------------------------------------------------------------------
@@ -315,6 +321,7 @@ function scrimSvg() {
 </svg>`;
 }
 
+<<<<<<< Updated upstream
 // In-article photo treatment: a 3:2 crop with a soft bottom-up scrim and a
 // small brand lockup, so it is clearly not the same crop as the cover.
 function bodyPhotoSvg({ section }) {
@@ -336,6 +343,8 @@ function bodyPhotoSvg({ section }) {
 </svg>`;
 }
 
+=======
+>>>>>>> Stashed changes
 function photoOverlaySvg({ title, kicker, caption }) {
   const maxTextWidth = WIDTH - MARGIN * 2 - 34;
   let size = 62;
@@ -373,12 +382,17 @@ function photoOverlaySvg({ title, kicker, caption }) {
 // Frontmatter
 // ---------------------------------------------------------------------------
 
+<<<<<<< Updated upstream
 function patchFrontmatter(post, { coverImage, alt, body }) {
+=======
+function patchFrontmatter(post, { coverImage, alt }) {
+>>>>>>> Stashed changes
   const block = [
     `coverImage: "${coverImage}"`,
     `coverImageAlt: "${alt.replace(/"/g, "'")}"`,
   ].join('\n');
   const existing = post.frontmatterText.replace(/^coverImage(Alt|Credit|CreditUrl)?:.*\r?\n/gm, '');
+<<<<<<< Updated upstream
   return `---\n${existing}\n${block}\n---\n${body ?? post.body}`;
 }
 
@@ -411,6 +425,9 @@ function escapeHtml(value = '') {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
+=======
+  return `---\n${existing}\n${block}\n---\n${post.body}`;
+>>>>>>> Stashed changes
 }
 
 // ---------------------------------------------------------------------------
@@ -431,10 +448,14 @@ async function render({ post, sample, mode, outDir }) {
 
   const key = sample ? `${post.slug}-${sample.key}` : `${post.slug}-cover`;
   const outPath = path.join(outDir, `${key}.jpg`);
+<<<<<<< Updated upstream
   const bodyPath = path.join(outDir, `${key}-body.jpg`);
   const coverImage = `/assets/blog/${key}.jpg`;
   // bodyFigure() appends "-body.jpg", so this stays the bare cover key.
   const bodyKey = key;
+=======
+  const coverImage = `/assets/blog/${key}.jpg`;
+>>>>>>> Stashed changes
 
   if (sample) {
     const base = await sharp(sample.file)
@@ -448,6 +469,7 @@ async function render({ post, sample, mode, outDir }) {
       ])
       .jpeg({ quality: 86, mozjpeg: true })
       .toFile(outPath);
+<<<<<<< Updated upstream
 
     const bodyBase = await sharp(sample.file)
       .resize(BODY_WIDTH, BODY_HEIGHT, { fit: 'cover', position: 'centre' })
@@ -468,11 +490,15 @@ async function render({ post, sample, mode, outDir }) {
       bodyCaption: `Illustration from the ${section} series`,
       sampleKey: sample.key,
     };
+=======
+    return { outPath, coverImage, alt: altForPhoto(title, section), sampleKey: sample.key };
+>>>>>>> Stashed changes
   }
 
   await sharp(Buffer.from(artworkSvg({ title, section, kicker, caption })))
     .jpeg({ quality: 88, mozjpeg: true })
     .toFile(outPath);
+<<<<<<< Updated upstream
   await sharp(Buffer.from(bodyArtworkSvg({ title, section })))
     .jpeg({ quality: 86, mozjpeg: true })
     .toFile(bodyPath);
@@ -487,16 +513,22 @@ async function render({ post, sample, mode, outDir }) {
     bodyCaption: `${section} · Couple in Bond`,
     sampleKey: null,
   };
+=======
+  return { outPath, coverImage, alt: `Cover artwork for ${title}`, sampleKey: null };
+>>>>>>> Stashed changes
 }
 
 function altForPhoto(title, section) {
   return `Cover photograph for the ${section} article ${title}`;
 }
 
+<<<<<<< Updated upstream
 function bodyAltForPhoto(section) {
   return `In-article photograph from the ${section} series`;
 }
 
+=======
+>>>>>>> Stashed changes
 async function main() {
   const options = parseArgs(process.argv.slice(2));
   if (options.help) {
@@ -521,6 +553,7 @@ async function main() {
       : posts.filter((post) => options.force || !post.frontmatter.coverImage);
 
   if (options.check) {
+<<<<<<< Updated upstream
     const missing = posts.filter((post) => !post.frontmatter.coverImage || !post.body.includes(BODY_START));
     if (missing.length) {
       console.error(`${missing.length} post(s) missing a cover or in-article figure:`);
@@ -533,6 +566,15 @@ async function main() {
       process.exit(1);
     }
     console.log(`OK: all ${posts.length} posts have a cover and in-article figure.`);
+=======
+    const missing = posts.filter((post) => !post.frontmatter.coverImage);
+    if (missing.length) {
+      console.error(`${missing.length} post(s) without a cover image:`);
+      for (const post of missing) console.error(`  ${post.slug}`);
+      process.exit(1);
+    }
+    console.log(`OK: all ${posts.length} posts have a cover image.`);
+>>>>>>> Stashed changes
     return;
   }
 
@@ -544,9 +586,14 @@ async function main() {
     const result = await render({ post, sample, mode: options.mode, outDir: options.out });
     post.frontmatter.coverImage = result.coverImage;
     post.frontmatter.coverImageAlt = result.alt;
+<<<<<<< Updated upstream
     const figure = bodyFigure({ key: result.bodyKey, alt: result.bodyAlt, caption: result.bodyCaption });
     fs.writeFileSync(post.file, patchFrontmatter(post, { ...result, body: insertBodyFigure(post.body, figure) }));
     console.log(`  ${post.slug} -> ${path.relative(rootDir, result.outPath)} + ${path.relative(rootDir, result.bodyPath)}${result.sampleKey ? ` (${result.sampleKey})` : ' (artwork)'}`);
+=======
+    fs.writeFileSync(post.file, patchFrontmatter(post, result));
+    console.log(`  ${post.slug} -> ${path.relative(rootDir, result.outPath)}${result.sampleKey ? ` (${result.sampleKey})` : ' (artwork)'}`);
+>>>>>>> Stashed changes
   }
   console.log(`Covers ready: ${targets.length} post(s), ${samples.length ? 'photo' : 'artwork'} mode.`);
 }

@@ -1,0 +1,16 @@
+---
+question: "What is the one tradition you would start this year if you could?"
+pageTitle: "What is the one tradition you would start this year if you could?"
+description: "Vote on the new ritual that would make the season feel like yours."
+intro: "Traditions are not inherited. They are chosen. This poll asks which new ritual couples would invent for themselves."
+topic: "Seasonal"
+slug: "one-tradition-would-start-this-20261210"
+listOrder: 60
+ogImage: "https://couplein.bond/assets/polls-hero-illustration.png"
+ogImageAlt: "Hands placing colorful relationship poll cards into a ballot box"
+companionHref: "../blog-posts/one-tradition-would-start-this-20261210-companion.html"
+companionTitle: "How to Invent a Tradition That Actually Sticks"
+options: ["Annual letter exchange on New Year's Eve", "Monthly first-day-of-month breakfast out", "Quarterly relationship retreat, one night away", "Weekly Sunday question: what went well, what needs work"]
+related: [{"href": "date-night-mood.html", "title": "What kind of date night sounds best this week?"}, {"href": "connection-ritual.html", "title": "What helps two people feel most connected?"}]
+draft: false
+---

@@ -656,7 +656,6 @@ function audit(posts, { requireApplied = false } = {}) {
     }
     if (requireApplied) {
       if (!/^coverImage: /m.test(frontmatter)) problems.push(`${slug}: frontmatter is missing coverImage`);
-      if (!body.includes(BODY_START)) problems.push(`${slug}: body is missing the image figure`);
       // Four-plus spaces of indent turns body HTML into an indented code block,
       // which ships the FAQ and callouts as raw escaped markup.
       if (/^ {4,}</m.test(body)) problems.push(`${slug}: body HTML is indented and will render as a code block`);

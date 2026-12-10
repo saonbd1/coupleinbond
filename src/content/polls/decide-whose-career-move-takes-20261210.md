@@ -1,0 +1,16 @@
+---
+question: "How do you decide whose career move takes priority?"
+pageTitle: "How do you decide whose career move takes priority?"
+description: "Vote on the framework couples use when ambition pulls in different directions."
+intro: "Two careers, one shared life. This poll asks how couples navigate the move that helps one and disrupts the other."
+topic: "Relationships"
+slug: "decide-whose-career-move-takes-20261210"
+listOrder: 56
+ogImage: "https://couplein.bond/assets/polls-hero-illustration.png"
+ogImageAlt: "Hands placing colorful relationship poll cards into a ballot box"
+companionHref: "../blog-posts/decide-whose-career-move-takes-20261210-companion.html"
+companionTitle: "When Two Careers Pull in Different Directions"
+options: ["Map it together: values, timeline, trade-offs", "Take turns: this move yours, next move mine", "The higher earner leads, the other adapts", "Remote-first so nobody has to choose"]
+related: [{"href": "date-night-mood.html", "title": "What kind of date night sounds best this week?"}, {"href": "connection-ritual.html", "title": "What helps two people feel most connected?"}]
+draft: false
+---

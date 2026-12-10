@@ -6,7 +6,11 @@ window.COUPLE_POLL_DATA = [
     title: "What kind of date night sounds best this week?",
     description: "A quick date-night poll for couples deciding whether to stay in, go out, or make room for a little spontaneity.",
     intro: "Date night does not need to be elaborate to feel meaningful. This poll is a small prompt for noticing what kind of energy you both want this week.",
+<<<<<<< Updated upstream
     related: ["habit-makes-relationship-feel-most-20261116", "after-relationship-that-left-doubting-20261113"],
+=======
+    related: ["makes-staycation-feel-like-real-20261210", "best-low-effort-date-night-20261210"],
+>>>>>>> Stashed changes
     options: ["A cozy night at home", "An unplanned adventure", "A long dinner and good conversation", "A little of everything"]
   },
   {
@@ -16,7 +20,11 @@ window.COUPLE_POLL_DATA = [
     title: "What helps two people feel most connected?",
     description: "Vote on the everyday relationship habits that help couples feel close, understood, and emotionally present.",
     intro: "Connection can grow through grand gestures, but it is often shaped by ordinary moments. Use this poll to compare the small things that matter to you.",
+<<<<<<< Updated upstream
     related: ["habit-makes-relationship-feel-most-20261116", "after-relationship-that-left-doubting-20261113"],
+=======
+    related: ["makes-staycation-feel-like-real-20261210", "best-low-effort-date-night-20261210"],
+>>>>>>> Stashed changes
     options: ["Small acts of care", "Uninterrupted conversation", "Shared goals", "Laughing together"]
   },
   {
@@ -454,7 +462,31 @@ window.COUPLE_POLL_DATA = [
     options: ["Missing everyday moments", "Trusting across distance", "Scheduling around time zones", "Feeling left out of daily life"]
   },
   {
+<<<<<<< Updated upstream
     id: "handle-wanting-different-amounts-time-20261102",
+=======
+    id: "matters-most-first-year-relationship-20261210",
+    topic: "relationships",
+    label: "Relationships",
+    title: "What matters most in the first year of a relationship?",
+    description: "Vote on the foundation that matters most when two people are still learning each other.",
+    intro: "The first year is equal parts exciting and uncertain. This poll asks which foundation helps a new relationship grow steady roots.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Honest communication", "Shared values", "Patience with flaws", "Fun and adventure"]
+  },
+  {
+    id: "builds-trust-fastest-new-relationship-20261210",
+    topic: "relationships",
+    label: "Relationships",
+    title: "What builds trust fastest in a new relationship?",
+    description: "Vote on the behavior that proves someone is trustworthy early on.",
+    intro: "Trust is earned in drops and lost in buckets. This poll asks which early behavior convinces you that someone is worth trusting.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Keeping small promises", "Being open about the past", "Showing up consistently", "Admitting mistakes quickly"]
+  },
+  {
+    id: "handle-wanting-different-amounts-time-20261210",
+>>>>>>> Stashed changes
     topic: "relationships",
     label: "Relationships",
     title: "How do you handle wanting different amounts of time apart?",
@@ -464,12 +496,17 @@ window.COUPLE_POLL_DATA = [
     options: ["Schedule the alone time like anything else", "One shared day, one separate day", "Ask what the space is for, then agree", "Say honestly that the gap is hurting us"]
   },
   {
+<<<<<<< Updated upstream
     id: "far-ahead-date-night-be-20261104",
+=======
+    id: "far-ahead-date-night-be-20261210",
+>>>>>>> Stashed changes
     topic: "date-night",
     label: "Date night",
     title: "How far ahead should date night be planned?",
     description: "Vote on how much notice a good date night actually needs.",
     intro: "Some couples need a plan on the calendar and others need the possibility of one. This poll compares the two instincts.",
+<<<<<<< Updated upstream
     related: ["matters-most-first-year-relationship-20261104", "date-night-mood"],
     options: ["Booked weeks in advance", "Decided that morning", "A standing weekly night, planned later", "Spontaneous, whenever the evening opens up"]
   },
@@ -582,6 +619,130 @@ window.COUPLE_POLL_DATA = [
     intro: "When an emotionally distant partner ends a relationship, the silence can feel louder than the breakup itself. This poll asks which question keeps circling for you.",
     related: ["habit-makes-relationship-feel-most-20261116", "date-night-mood"],
     options: ["Do they miss me at all", "Why they went so quiet", "How to stop checking their socials", "How to trust the next person"]
+=======
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Booked weeks in advance", "Decided that morning", "A standing weekly night, planned later", "Spontaneous, whenever the evening opens up"]
+  },
+  {
+    id: "decide-whose-career-move-takes-20261210",
+    topic: "relationships",
+    label: "Relationships",
+    title: "How do you decide whose career move takes priority?",
+    description: "Vote on the framework couples use when ambition pulls in different directions.",
+    intro: "Two careers, one shared life. This poll asks how couples navigate the move that helps one and disrupts the other.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Map it together: values, timeline, trade-offs", "Take turns: this move yours, next move mine", "The higher earner leads, the other adapts", "Remote-first so nobody has to choose"]
+  },
+  {
+    id: "fairest-way-handle-money-incomes-20261210",
+    topic: "relationships",
+    label: "Relationships",
+    title: "What is the fairest way to handle money when incomes are unequal?",
+    description: "Vote on the system that keeps both partners feeling like equal stakeholders.",
+    intro: "Different paychecks, shared life. This poll compares the money systems that prevent resentment from compounding.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Proportional to income: same percentage, different dollars", "Joint pot, personal allowance each", "Split essentials evenly, discretionary by earner", "One pot, full transparency, no allowances"]
+  },
+  {
+    id: "life-gets-hard-first-thing-20261210",
+    topic: "relationships",
+    label: "Relationships",
+    title: "When life gets hard, what is the first thing you need from your partner?",
+    description: "Vote on the support that anchors you when the world shakes.",
+    intro: "Crisis reveals the partnership. This poll asks what support actually holds when everything else is falling.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Steady presence: you are here, not fixing", "Action orientation: handle the logistics so I do not have to", "Emotional containment: you hold the panic so I can breathe", "Perspective: remind me of what is true and what is noise"]
+  },
+  {
+    id: "repair-after-fight-that-had-20261210",
+    topic: "relationships",
+    label: "Relationships",
+    title: "How do you repair after a fight that had no winner?",
+    description: "Vote on the reconciliation move that restores connection without re-litigating the argument.",
+    intro: "The fight ended. Nobody apologized. The silence is louder than the shouting was. This poll asks what breaks the standoff.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["A small olive branch: tea, a note, a touch", "Naming the part you own without the but", "Scheduling the real talk for when calm returns", "Humor that says we are still us underneath it"]
+  },
+  {
+    id: "one-tradition-would-start-this-20261210",
+    topic: "seasonal",
+    label: "Seasonal",
+    title: "What is the one tradition you would start this year if you could?",
+    description: "Vote on the new ritual that would make the season feel like yours.",
+    intro: "Traditions are not inherited. They are chosen. This poll asks which new ritual couples would invent for themselves.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Annual letter exchange on New Year's Eve", "Monthly first-day-of-month breakfast out", "Quarterly relationship retreat, one night away", "Weekly Sunday question: what went well, what needs work"]
+  },
+  {
+    id: "want-be-celebrated-birthday-inside-20261210",
+    topic: "seasonal",
+    label: "Seasonal",
+    title: "How do you want to be celebrated on your birthday inside the relationship?",
+    description: "Vote on the birthday love language that makes the day feel like yours.",
+    intro: "Some people want a party. Some want silence. Most want to be known. This poll asks what celebration actually lands.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["A day designed around my favorite things", "One meaningful gift, zero fanfare", "The partner handles all logistics so I decide nothing", "A handwritten letter and an ordinary Tuesday"]
+  },
+  {
+    id: "last-learn-something-new-about-20261210",
+    topic: "connection",
+    label: "Connection",
+    title: "When did you last learn something new about your partner?",
+    description: "Vote on the moment that reminded you there is always more to discover.",
+    intro: "Curiosity is the antidote to taking each other for granted. This poll asks when the last genuine surprise arrived.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["During a random Tuesday conversation", "On a trip that changed the rhythm", "Through a friend or family story", "I cannot remember, and that worries me"]
+  },
+  {
+    id: "one-thing-partner-that-makes-20261210",
+    topic: "connection",
+    label: "Connection",
+    title: "What is the one thing your partner does that makes you feel chosen?",
+    description: "Vote on the small proof that says you are still the one they would pick today.",
+    intro: "Feeling chosen is quieter than feeling loved, and it lands deeper. This poll asks which everyday gesture proves you are still the pick.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["A text that says saw this thought of you", "Choosing your show even when tired", "Saving the last bite for you", "Introducing you with pride"]
+  },
+  {
+    id: "mean-really-listen-partner-20261210",
+    topic: "connection",
+    label: "Connection",
+    title: "What does it mean to really listen to your partner?",
+    description: "Vote on the listening habit that makes your partner feel heard instead of processed.",
+    intro: "Most people listen to reply. This poll asks what listening looks like when the goal is understanding.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["No phone, eye contact, zero interruptions", "Reflecting back before responding", "Asking one follow-up that shows you stayed", "Holding the silence when they pause"]
+  },
+  {
+    id: "one-question-afraid-ask-partner-20261210",
+    topic: "connection",
+    label: "Connection",
+    title: "What is the one question you are afraid to ask your partner?",
+    description: "Vote on the conversation that would change everything if you had the courage to start it.",
+    intro: "Every couple has the unasked question. This poll names the fear and the freedom on the other side of it.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Are we still growing in the same direction", "Do you still choose me the way you did at the start", "What is the one thing you need that I am not giving", "What would you change about us if you could"]
+  },
+  {
+    id: "best-low-effort-date-night-20261210",
+    topic: "date-night",
+    label: "Date night",
+    title: "What is the best low-effort date night that still feels special?",
+    description: "Vote on the date that delivers maximum connection for minimum logistics.",
+    intro: "Energy is low, calendar is full, but the relationship needs a deposit. This poll asks which easy date actually lands.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Takeout on the floor with a blanket fort", "Walk the neighborhood with one coffee each", "Twenty questions by candlelight, no phones", "Re-watch the movie from your first date"]
+  },
+  {
+    id: "makes-staycation-feel-like-real-20261210",
+    topic: "date-night",
+    label: "Date night",
+    title: "What makes a staycation feel like a real getaway?",
+    description: "Vote on the boundary that turns a weekend at home into a weekend away.",
+    intro: "No travel budget, no PTO left, but the need for a break is real. This poll asks what makes home feel like a hotel.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["Phones on airplane mode from Friday 6 pm", "Sleep in a different room or swap sides", "Zero chores: paper plates, takeout, laundry banned", "A theme: Paris night, cabin vibes, spa weekend"]
+>>>>>>> Stashed changes
   },
 ];
 

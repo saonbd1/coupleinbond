@@ -168,6 +168,7 @@ jobs:
           # no local assets, so it runs on the ubuntu runner.
           node scripts/cover-generator.mjs
 
+<<<<<<< Updated upstream
       - name: Generate OG share images for polls
         if: steps.weekday.outputs.publish == 'true' && steps.guard.outputs.skip != 'true'
         run: |
@@ -177,6 +178,8 @@ jobs:
           # Self-contained (SVG + sharp), no network.
           node scripts/poll-og-generator.mjs
 
+=======
+>>>>>>> Stashed changes
       - name: Validate release (localized content + build + SEO + links)
         if: steps.weekday.outputs.publish == 'true' && steps.guard.outputs.skip != 'true'
         run: npm run validate:release
@@ -187,7 +190,11 @@ jobs:
           TARGET_DATE: ${{ steps.target.outputs.date }}
         run: |
           set -xe
+<<<<<<< Updated upstream
           git add public/poll-data.js src/content/polls src/content/blog public/sitemap.xml scripts/poll_history.json public/assets/blog public/assets/polls
+=======
+          git add public/poll-data.js src/content/polls src/content/blog public/sitemap.xml scripts/poll_history.json public/assets/blog
+>>>>>>> Stashed changes
           if git diff --cached --quiet; then
             echo "No changes to commit - polls already up to date."
             exit 0
