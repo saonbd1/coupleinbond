@@ -1,0 +1,6 @@
+{
+  "disabledSkills": [
+    "ai-gateway",
+    "vercel-connect"
+  ]
+}
