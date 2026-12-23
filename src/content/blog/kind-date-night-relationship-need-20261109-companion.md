@@ -23,6 +23,7 @@ draft: false
 keywords: ["What kind of date night does your relationship need right now?", "date night advice", "couple date night ideas"]
 tags: ["What kind of date night does your relationship need right now?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for Date Night Ideas by Deficit: Novelty, Comfort, Play, or Depth?"
 coverImage: "/assets/blog/kind-date-night-relationship-need-20261109-companion-cover.jpg"
 coverImageAlt: "Cover artwork for Date Night Ideas by Deficit: Novelty, Comfort, Play, or Depth?"
 ---

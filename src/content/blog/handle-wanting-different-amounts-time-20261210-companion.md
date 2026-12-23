@@ -23,6 +23,7 @@ draft: false
 keywords: ["How do you handle wanting different amounts of time apart?", "relationships advice", "couple relationships ideas"]
 tags: ["How do you handle wanting different amounts of time apart?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for When One Partner Needs More Space Than the Other"
 coverImage: "/assets/blog/handle-wanting-different-amounts-time-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for When One Partner Needs More Space Than the Other"
 ---

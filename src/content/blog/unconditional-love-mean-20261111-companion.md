@@ -23,6 +23,7 @@ draft: false
 keywords: ["What does unconditional love mean to you?", "connection advice", "couple connection ideas"]
 tags: ["What does unconditional love mean to you?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for Unconditional Love Is Not Unconditional Tolerance: Devotion With a Spine"
 coverImage: "/assets/blog/unconditional-love-mean-20261111-companion-cover.jpg"
 coverImageAlt: "Cover artwork for Unconditional Love Is Not Unconditional Tolerance: Devotion With a Spine"
 ---

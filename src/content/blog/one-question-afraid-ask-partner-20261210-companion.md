@@ -23,6 +23,7 @@ draft: false
 keywords: ["What is the one question you are afraid to ask your partner?", "connection advice", "couple connection ideas"]
 tags: ["What is the one question you are afraid to ask your partner?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for The Question You Are Not Asking Is the One Shaping Your Relationship"
 coverImage: "/assets/blog/one-question-afraid-ask-partner-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for The Question You Are Not Asking Is the One Shaping Your Relationship"
 ---

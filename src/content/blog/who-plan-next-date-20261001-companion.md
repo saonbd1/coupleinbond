@@ -10,10 +10,6 @@ datePublished: "2026-10-01"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: who-plan-next-date-20261001-companion
-coverImage: "/assets/blog/notebook-coffee-cover.jpg"
-coverImageAlt: "An open notebook, pen, and coffee cup on a wooden desk"
-coverImageCredit: "Hope House Press hopehousepress"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Planning_over_coffee_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Planning is part of the romance, but it should not always fall on one person. Here is the fairest way to share it."
 cardTitle: "Who Should Plan Date Night in a Relationship"
@@ -33,6 +29,8 @@ tags:
   - "date night advice"
   - "couple date night ideas"
 asideHtml: ""
+coverImage: "/assets/blog/who-plan-next-date-20261001-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Who Should Plan Date Night in a Relationship"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Someone finds the restaurant, checks the hours, books the table, and remembers the anniversary of the first one.</li><li>Strict alternation: your month, my month, no exceptions.</li><li>A gentle rule: the planner gets pampered on the date. Effort earns appreciation, not just attendance.</li></ul></div>

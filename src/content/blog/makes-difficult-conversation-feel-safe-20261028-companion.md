@@ -10,10 +10,6 @@ datePublished: "2026-10-28"
 dateModified: "2026-10-28"
 section: "Connection"
 slug: "makes-difficult-conversation-feel-safe-20261028-companion"
-coverImage: "/assets/blog/couple-walking-street-cover.jpg"
-coverImageAlt: "A couple walking side by side through a quiet street"
-coverImageCredit: "Sweet Ice Cream Photography sweeticecreamphotography"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Chilling_lovers._(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "Safety in a hard talk is mostly a matter of sequence and exit. Here is how couples make difficult topics discussable rather than avoidable."
 cardTitle: "How to Make a Difficult Conversation Feel Safe"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What makes a difficult conversation feel safe?", "connection advice", "couple connection ideas"]
 tags: ["What makes a difficult conversation feel safe?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/makes-difficult-conversation-feel-safe-20261028-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Make a Difficult Conversation Feel Safe"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A difficult conversation feels unsafe for one specific and fixable reason: nobody knows how it ends.</li><li>Ask first: is now a workable time for a difficult subject.</li><li>A gentle rule: raise hard topics while you are both calm, not while one of you is right.</li></ul></div>

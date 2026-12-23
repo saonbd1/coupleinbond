@@ -10,10 +10,6 @@ datePublished: "2026-10-23"
 dateModified: "2026-10-23"
 section: "Connection"
 slug: "helps-feel-understood-without-explaining-20261023-companion"
-coverImage: "/assets/blog/couple-field-golden-cover.jpg"
-coverImageAlt: "A couple sitting close together in a field at golden hour"
-coverImageCredit: "Scott Webb scottwebb"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Love_Story_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "Explanation is work, and being read correctly is relief. Here is what makes a partner feel understood before they say anything."
 cardTitle: "How Couples Feel Understood Without Having to Explain Themselves"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What helps you feel understood without explaining yourself?", "connection advice", "couple connection ideas"]
 tags: ["What helps you feel understood without explaining yourself?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/helps-feel-understood-without-explaining-20261023-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How Couples Feel Understood Without Having to Explain Themselves"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Some people seem easy to read and others seem impossible, and most of that difference is where attention was aimed rather than how much love was felt.</li><li>Say the thing you noticed instead of waiting to be asked about it.</li><li>One honest test: name one thing about your partner that changed this month and that they never mentioned.</li></ul></div>

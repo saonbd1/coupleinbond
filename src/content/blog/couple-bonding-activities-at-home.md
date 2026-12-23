@@ -10,10 +10,6 @@ datePublished: "2026-08-13"
 dateModified: "2026-08-13"
 section: "Couple Bonding"
 slug: couple-bonding-activities-at-home
-coverImage: "/assets/blog/home-work-cover.jpg"
-coverImageAlt: "Two people working at a shared table at home"
-coverImageCredit: "Crew crew"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Couple_working_at_home_(Unsplash).jpg"
 tag: "BONDING"
 excerpt: "Simple, meaningful ways to connect deeper when staying in sounds better than going out."
 cardTitle: "25 Couple Bonding Activities at Home"
@@ -32,6 +28,8 @@ tags:
   - "at home"
 asideHtml: |-
   <aside class="article-aside"><h2>Keep the idea going</h2><p>Use the love calculator for a playful moment, then choose one question to talk about together.</p><a href="../calculator.html#calcBtn">Try the calculator →</a>
+coverImage: "/assets/blog/couple-bonding-activities-at-home-cover.jpg"
+coverImageAlt: "Cover artwork for 25 Couple Bonding Activities at Home"
 ---
 
 <p>Home can become a place where two people pass each other between tasks. It can also become the place where you start noticing each other again. These couple bonding activities at home are designed to be easy to begin and flexible enough for different moods, budgets, and relationship stages.</p><h2>Start with a small shared ritual</h2><p>Pick one activity that takes less than twenty minutes. Make tea and ask each other one good question. Put phones in another room and take turns naming one moment from the day that felt heavy and one that felt light. The point is not to produce a perfect conversation. The point is to arrive.</p>

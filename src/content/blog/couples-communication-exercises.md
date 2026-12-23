@@ -10,10 +10,6 @@ datePublished: "2026-08-13"
 dateModified: "2026-08-13"
 section: "Communication"
 slug: couples-communication-exercises
-coverImage: "/assets/blog/coffee-hands-table-cover.jpg"
-coverImageAlt: "Two pairs of hands around glasses of tea across a table"
-coverImageCredit: "Matthew Henry matthewhenry"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Friends_talking_over_tea_(Unsplash).jpg"
 tag: "COMMUNICATION"
 excerpt: "Gentle prompts and small practices that make room for listening, repair, and appreciation."
 cardTitle: "Couples Communication Exercises for More Emotional Intimacy"
@@ -33,6 +29,8 @@ tags:
   - "relationship check in"
 asideHtml: |-
   <aside class="article-aside"><h2>One good question</h2><p>What would help you feel more understood this week?</p><a href="../calculator.html#calcBtn">Take a playful break →</a></aside>
+coverImage: "/assets/blog/couples-communication-exercises-cover.jpg"
+coverImageAlt: "Cover artwork for Couples Communication Exercises for More Emotional Intimacy"
 ---
 
 <p>When a relationship feels busy or tense, “we need to communicate better” can sound too large to act on. A small communication exercise gives the idea a shape. Start with ten minutes, remove the pressure to solve everything, and focus on understanding what is happening between you.</p><h2>1. The two-minute turn</h2><p>Set a timer for two minutes. One person answers: “What has been taking up space in my mind?” The other person listens without interrupting, correcting, or planning a response. Switch roles, then each person says one sentence beginning with “What I heard was…”</p>

@@ -10,10 +10,6 @@ datePublished: "2026-10-17"
 dateModified: "2026-10-21"
 section: "Relationships"
 slug: "makes-relationship-feel-equal-20261017-companion"
-coverImage: "/assets/blog/feet-grass-cover.jpg"
-coverImageAlt: "Two pairs of feet standing close together on grass"
-coverImageCredit: "Scott Webb scottwebb"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Couple_stands_together_on_grass_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "Equality is felt in small daily moments. Here is what makes both people feel like true partners rather than passengers."
 cardTitle: "What Makes a Relationship Feel Truly Equal"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What makes a relationship feel equal?", "relationships advice", "couple relationships ideas"]
 tags: ["What makes a relationship feel equal?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/makes-relationship-feel-equal-20261017-companion-cover.jpg"
+coverImageAlt: "Cover artwork for What Makes a Relationship Feel Truly Equal"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>No couple ever signed a fairness agreement and felt equal forever.</li><li>List every recurring task, visible and invisible, then rebalance.</li><li>A gentle rule: audit the invisible work. Planning, remembering, and worrying are labor too.</li></ul></div>

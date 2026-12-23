@@ -10,10 +10,6 @@ datePublished: "2026-10-04"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: "keeps-spark-alive-long-relationship-20261004-companion"
-coverImage: "/assets/blog/love-sparkler-cover.jpg"
-coverImageAlt: "The word love written in the air with a sparkler"
-coverImageCredit: "Brigitte Tohm brigittetohm"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Love_in_sparkles_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "The spark does not fade on its own; it fades when couples stop being curious. Here are habits that keep long love feeling alive."
 cardTitle: "How to Keep the Spark Alive in a Long Relationship"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What keeps the spark alive in a long relationship?", "connection advice", "couple connection ideas"]
 tags: ["What keeps the spark alive in a long relationship?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/keeps-spark-alive-long-relationship-20261004-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Keep the Spark Alive in a Long Relationship"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>People blame time for a fading spark, but the culprit is usually familiarity without curiosity.</li><li>One new shared experience a month, however small.</li><li>A gentle rule: novelty together beats novelty alone. New experiences bond; separate routines drift.</li></ul></div>

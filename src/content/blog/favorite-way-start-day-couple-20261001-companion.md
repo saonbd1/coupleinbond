@@ -10,10 +10,6 @@ datePublished: "2026-10-01"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: favorite-way-start-day-couple-20261001-companion
-coverImage: "/assets/blog/breakfast-bed-cover.jpg"
-coverImageAlt: "A breakfast tray with orange juice beside someone sitting up in bed"
-coverImageCredit: "Toa Heftiba heftiba"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Breakfast_in_bed_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "Mornings set the emotional weather for the whole day. Here is the small shared start that helps a couple face everything as a team."
 cardTitle: "The Couple Morning Ritual That Starts the Day Right"
@@ -33,6 +29,8 @@ tags:
   - "connection advice"
   - "couple connection ideas"
 asideHtml: ""
+coverImage: "/assets/blog/favorite-way-start-day-couple-20261001-companion-cover.jpg"
+coverImageAlt: "Cover artwork for The Couple Morning Ritual That Starts the Day Right"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The way you greet each other in the morning quietly programs the day.</li><li>Coffee in bed with no phones for the first ten minutes.</li><li>A gentle rule: touch before tech. One hug before the first scroll changes the whole morning.</li></ul></div>

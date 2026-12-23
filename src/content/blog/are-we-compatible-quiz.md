@@ -10,10 +10,6 @@ datePublished: "2026-08-14"
 dateModified: "2026-08-14"
 section: "Compatibility"
 slug: are-we-compatible-quiz
-coverImage: "/assets/blog/inked-couple-cover.jpg"
-coverImageAlt: "Two tattooed partners standing close, looking into each other’s eyes"
-coverImageCredit: "Clem Onojeghuo clemono2"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Inked_couple_(Unsplash).jpg"
 tag: "REFLECTION"
 excerpt: "Replace a yes-or-no verdict with better questions about communication, values, conflict, and daily life."
 cardTitle: "Are We Compatible? A Gentle Quiz for Couples"
@@ -33,6 +29,8 @@ tags:
   - "relationship questions"
 asideHtml: |-
   <aside class="article-aside"><h2>Ask a better question</h2><p>Use a playful result as a doorway to a real conversation.</p><a href="../compatibility-quiz.html">Open the quiz →</a><a href="relationship-compatibility-guide.html">Read the Compatibility Guide →</a></aside>
+coverImage: "/assets/blog/are-we-compatible-quiz-cover.jpg"
+coverImageAlt: "Cover artwork for Are We Compatible? A Gentle Quiz for Couples"
 ---
 
 <p>When a relationship feels new, people often look for signs. You may notice how easily you talk, how often you laugh, or how naturally you make plans together. You may also notice moments that leave you unsure.</p><h2>A simple compatibility check for two people</h2><p>Read each statement and answer with often, sometimes, or not yet. The words matter less than the explanation behind them.</p>

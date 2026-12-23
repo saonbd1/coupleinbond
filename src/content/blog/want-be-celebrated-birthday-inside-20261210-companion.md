@@ -23,6 +23,7 @@ draft: false
 keywords: ["How do you want to be celebrated on your birthday inside the relationship?", "seasonal advice", "couple seasonal ideas"]
 tags: ["How do you want to be celebrated on your birthday inside the relationship?", "seasonal advice", "couple seasonal ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for How to Celebrate Your Partner's Birthday the Way They Actually Want"
 coverImage: "/assets/blog/want-be-celebrated-birthday-inside-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for How to Celebrate Your Partner's Birthday the Way They Actually Want"
 ---

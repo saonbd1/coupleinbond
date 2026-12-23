@@ -10,10 +10,6 @@ datePublished: "2026-10-13"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: "best-way-say-sorry-after-20261013-companion"
-coverImage: "/assets/blog/embrace-doorway-cover.jpg"
-coverImageAlt: "A couple embracing in a brick doorway at dusk"
-coverImageCredit: "andrew welch andrewwelch3"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Embracing_by_brick_wall_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "Small fights are normal; staying stuck in them is optional. Here is how to end a silly argument with warmth instead of pride."
 cardTitle: "How to Say Sorry After a Silly Fight"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What is the best way to say sorry after a silly fight?", "connection advice", "couple connection ideas"]
 tags: ["What is the best way to say sorry after a silly fight?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/best-way-say-sorry-after-20261013-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Say Sorry After a Silly Fight"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Relationship researchers found that how a couple ends a disagreement predicts happiness far better than how often they disagree.</li><li>Say the plain words first: I was wrong about that.</li><li>A gentle rule: apologize for your part, not their reaction. I snapped beats you made me snap, every time.</li></ul></div>

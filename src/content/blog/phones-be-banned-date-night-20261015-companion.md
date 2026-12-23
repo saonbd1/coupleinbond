@@ -10,10 +10,6 @@ datePublished: "2026-10-15"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: "phones-be-banned-date-night-20261015-companion"
-coverImage: "/assets/blog/devices-couch-cover.jpg"
-coverImageAlt: "A tablet and a phone lying face up on a grey sofa cushion"
-coverImageCredit: "Oliur Rahman ultralinx"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Mobile_technology_on_a_sofa_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "The phone is the third wheel on most modern dates. Here is whether date night deserves a strict no-phone rule, and what works instead."
 cardTitle: "Should Couples Ban Phones on Date Night"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["Should phones be banned on date night?", "date night advice", "couple date night ideas"]
 tags: ["Should phones be banned on date night?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/phones-be-banned-date-night-20261015-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Should Couples Ban Phones on Date Night"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Every glance at a screen is a micro-rejection: this notification outranks you right now.</li><li>Full drawer mode: phones parked from hello to goodnight.</li><li>A gentle rule: whoever touches their phone first does the dishes. Playful stakes beat lectures.</li></ul></div>

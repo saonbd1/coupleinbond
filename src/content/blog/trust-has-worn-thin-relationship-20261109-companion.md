@@ -23,6 +23,7 @@ draft: false
 keywords: ["When trust has worn thin in a relationship, what restores it fastest?", "relationships advice", "couple relationships ideas"]
 tags: ["When trust has worn thin in a relationship, what restores it fastest?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for How to Rebuild Trust After Distance, One Unglamorous Kept Promise at a Time"
 coverImage: "/assets/blog/trust-has-worn-thin-relationship-20261109-companion-cover.jpg"
 coverImageAlt: "Cover artwork for How to Rebuild Trust After Distance, One Unglamorous Kept Promise at a Time"
 ---

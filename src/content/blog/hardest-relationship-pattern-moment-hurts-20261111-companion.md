@@ -23,6 +23,7 @@ draft: false
 keywords: ["In your hardest relationship pattern, which moment hurts the most?", "relationships advice", "couple relationships ideas"]
 tags: ["In your hardest relationship pattern, which moment hurts the most?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for The Anxious-Avoidant Push-Pull Cycle, and the Exits Couples Keep Missing"
 coverImage: "/assets/blog/hardest-relationship-pattern-moment-hurts-20261111-companion-cover.jpg"
 coverImageAlt: "Cover artwork for The Anxious-Avoidant Push-Pull Cycle, and the Exits Couples Keep Missing"
 ---

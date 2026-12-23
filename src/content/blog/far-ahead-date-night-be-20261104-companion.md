@@ -23,6 +23,7 @@ draft: false
 keywords: ["How far ahead should date night be planned?", "date night advice", "couple date night ideas"]
 tags: ["How far ahead should date night be planned?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for How Much Notice Does Date Night Really Need"
 coverImage: "/assets/blog/far-ahead-date-night-be-20261104-companion-cover.jpg"
 coverImageAlt: "Cover artwork for How Much Notice Does Date Night Really Need"
 ---

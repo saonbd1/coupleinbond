@@ -10,10 +10,6 @@ datePublished: "2026-10-17"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: "who-plan-next-date-20261017-companion"
-coverImage: "/assets/blog/chairs-table-cover.jpg"
-coverImageAlt: "Two chairs facing each other across a table in silhouette"
-coverImageCredit: "Steve Halama steve3p_0"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Conversation_table_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Planning a date night means a dozen small decisions nobody sees. Here is how couples split that invisible work without keeping score."
 cardTitle: "Who Should Plan Date Night? A Fair Way to Split the Invisible Work"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["who should plan date night", "sharing date night planning", "invisible labor in relationships"]
 tags: ["who should plan date night", "sharing date night planning", "invisible labor in relationships"]
 asideHtml: ""
+coverImage: "/assets/blog/who-plan-next-date-20261017-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Who Should Plan Date Night? A Fair Way to Split the Invisible Work"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Booking the table is the last of about a dozen decisions. The other eleven are the job.</li><li>Strict alternation fails when one partner carries the whole month's mental load alone.</li><li>A gentle rule: whoever plans the night chooses the effort level, and both of you accept it without grading.</li></ul></div>

@@ -10,10 +10,6 @@ datePublished: "2026-10-26"
 dateModified: "2026-10-26"
 section: "Relationships"
 slug: "couples-keep-some-things-private-20261026-companion"
-coverImage: "/assets/blog/locket-book-cover.jpg"
-coverImageAlt: "An ornate locket resting on an open book"
-coverImageCredit: "freestocks.org freestocks"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Locket_on_open_book_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "Honesty and privacy can feel like opposites in love. Here is where healthy couples draw the line between secrecy and space."
 cardTitle: "Should Couples Keep Some Things Private"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["Should couples keep some things private from each other?", "relationships advice", "couple relationships ideas"]
 tags: ["Should couples keep some things private from each other?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/couples-keep-some-things-private-20261026-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Should Couples Keep Some Things Private"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The confusion causes most privacy fights.</li><li>Finances, health, and plans that affect both: always shared.</li><li>A gentle rule: share what affects them, keep what restores you. Secrets corrode; solitude renews.</li></ul></div>

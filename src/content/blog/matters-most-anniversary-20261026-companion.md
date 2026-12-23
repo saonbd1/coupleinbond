@@ -10,10 +10,6 @@ datePublished: "2026-10-26"
 dateModified: "2026-10-26"
 section: "Seasonal"
 slug: "matters-most-anniversary-20261026-companion"
-coverImage: "/assets/blog/wedding-cliff-cover.jpg"
-coverImageAlt: "A couple embracing on a cliff edge above a wide landscape"
-coverImageCredit: "Brian Hartley mrbrianhartley"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Wedding_couple_hug_on_cliff_(Unsplash).jpg"
 tag: "SEASONAL"
 excerpt: "Anniversaries land when they say something specific about the two of you. Here is how to decide what you are saying before you book anything."
 cardTitle: "How to Mark an Anniversary Without Turning It Into a Test"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What matters most on an anniversary?", "seasonal advice", "couple seasonal ideas"]
 tags: ["What matters most on an anniversary?", "seasonal advice", "couple seasonal ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/matters-most-anniversary-20261026-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Mark an Anniversary Without Turning It Into a Test"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A birthday asks nothing about the relationship.</li><li>Repeating the first date: says the story still matters more than the upgrade.</li><li>One honest test: the plan should be impossible to send to somebody else by mistake.</li></ul></div>

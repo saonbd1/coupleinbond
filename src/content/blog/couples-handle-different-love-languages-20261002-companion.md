@@ -10,10 +10,6 @@ datePublished: "2026-10-02"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: couples-handle-different-love-languages-20261002-companion
-coverImage: "/assets/blog/hands-golden-gate-cover.jpg"
-coverImageAlt: "Two people holding hands with the Golden Gate Bridge in the distance"
-coverImageCredit: "Josh Felise jfelise"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Holding_hands_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "One person shows love with words, the other with actions, and both wonder if they are understood. Here is how to meet in the middle."
 cardTitle: "How Couples Bridge Different Love Languages"
@@ -33,6 +29,8 @@ tags:
   - "connection advice"
   - "couple connection ideas"
 asideHtml: ""
+coverImage: "/assets/blog/couples-handle-different-love-languages-20261002-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How Couples Bridge Different Love Languages"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>You can love someone enormously in a language they do not speak and still leave them feeling unloved.</li><li>Take the love-languages quiz together and compare results.</li><li>A gentle rule: love them in their language on ordinary days, and in yours on special ones.</li></ul></div>

@@ -10,10 +10,6 @@ datePublished: "2026-10-23"
 dateModified: "2026-10-23"
 section: "Seasonal"
 slug: "best-gift-couple-can-give-20261023-companion"
-coverImage: "/assets/blog/gift-tags-cover.jpg"
-coverImageAlt: "Kraft gift tags with handwritten notes reading kiss me"
-coverImageCredit: "Mira Bozhko miroslava"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Valentine%27s_Day_gift_(Unsplash).jpg"
 tag: "SEASONAL"
 excerpt: "Expensive is not the same as noticed. Here is why the best presents prove you were paying attention long before the occasion arrived."
 cardTitle: "What Makes a Gift Land in a Long Relationship"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What is the best gift a couple can give each other?", "seasonal advice", "couple seasonal ideas"]
 tags: ["What is the best gift a couple can give each other?", "seasonal advice", "couple seasonal ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/best-gift-couple-can-give-20261023-companion-cover.jpg"
+coverImageAlt: "Cover artwork for What Makes a Gift Land in a Long Relationship"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A gift is a receipt for attention, which is why an expensive object chosen from a website can lose to a cheap thing someone mentioned in passing back in June.</li><li>The detail you remembered: mention it now, then buy it later.</li><li>A gentle rule: if you bought it that afternoon, add the sentence that explains why it is for them.</li></ul></div>

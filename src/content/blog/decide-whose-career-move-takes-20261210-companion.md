@@ -23,6 +23,7 @@ draft: false
 keywords: ["How do you decide whose career move takes priority?", "relationships advice", "couple relationships ideas"]
 tags: ["How do you decide whose career move takes priority?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for When Two Careers Pull in Different Directions"
 coverImage: "/assets/blog/decide-whose-career-move-takes-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for When Two Careers Pull in Different Directions"
 ---

@@ -10,10 +10,6 @@ datePublished: "2026-10-01"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: partner-reconnect-after-hard-day-20261001-companion
-coverImage: "/assets/blog/couch-couple-cover.jpg"
-coverImageAlt: "A couple relaxing together on a sofa in low evening light"
-coverImageCredit: "angga aditya anggaditya27"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Couch_Serenade_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "Stress comes home with you unless you leave it at the door on purpose. Here are gentle ways to land softly together at the end of a hard day."
 cardTitle: "How Couples Reconnect After a Hard Day"
@@ -33,6 +29,8 @@ tags:
   - "connection advice"
   - "couple connection ideas"
 asideHtml: ""
+coverImage: "/assets/blog/partner-reconnect-after-hard-day-20261001-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How Couples Reconnect After a Hard Day"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The first twenty minutes after work shape the whole evening.</li><li>A quiet hug at the door before any talk about the day.</li><li>A gentle rule: greet the person before the problem. Ten calm minutes together beats an hour of venting apart.</li></ul></div>

@@ -23,6 +23,7 @@ draft: false
 keywords: ["What is the best low-effort date night that still feels special?", "date night advice", "couple date night ideas"]
 tags: ["What is the best low-effort date night that still feels special?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for Low-Effort Date Nights That Actually Feel Like Dates"
 coverImage: "/assets/blog/best-low-effort-date-night-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for Low-Effort Date Nights That Actually Feel Like Dates"
 ---

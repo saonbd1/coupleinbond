@@ -10,10 +10,6 @@ datePublished: "2026-10-11"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: "perfect-home-date-night-20261011-companion"
-coverImage: "/assets/blog/wine-bar-cover.jpg"
-coverImageAlt: "A red wine glass on a wooden table with bistro lights behind"
-coverImageCredit: "Serge Esteve sce767"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Outdoor_wine_dinner_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "The best dates do not always need reservations. Here is the cozy home evening that beats any expensive night out."
 cardTitle: "The Perfect At-Home Date Night Guide"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What is the perfect at-home date night?", "date night advice", "couple date night ideas"]
 tags: ["What is the perfect at-home date night?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/perfect-home-date-night-20261011-companion-cover.jpg"
+coverImageAlt: "Cover artwork for The Perfect At-Home Date Night Guide"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Restaurants charge for atmosphere you can create free with dimmed lights, a shared blanket, and phones in another room.</li><li>Movie night with a theme: snacks matched to the film.</li><li>A gentle rule: plan it like a real date. Set a time, dress slightly up, and phones stay parked.</li></ul></div>

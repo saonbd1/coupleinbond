@@ -10,10 +10,6 @@ datePublished: "2026-10-11"
 dateModified: "2026-10-11"
 section: "Compatibility"
 slug: relationship-compatibility-guide
-coverImage: "/assets/blog/couple-paradise-cover.jpg"
-coverImageAlt: "A couple standing together with a tropical coastline behind them"
-coverImageCredit: "Christopher Campbell chrisjoelcampbell"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Couple_in_Paradise._(Unsplash).jpg"
 tag: "GUIDE"
 excerpt: "One hub for every compatibility quiz and question set, plus a simple way to turn a playful result into a real conversation."
 cardTitle: "Relationship Compatibility Guide: Quizzes, Questions, and Next Steps"
@@ -34,6 +30,8 @@ tags:
   - "compatibility quiz"
 asideHtml: |-
   <aside class="article-aside"><h2>Ready to check in?</h2><p>Take a playful quiz, then choose one answer to discuss with care.</p><a href="../compatibility-quiz.html">Open the compatibility quiz →</a></aside>
+coverImage: "/assets/blog/relationship-compatibility-guide-cover.jpg"
+coverImageAlt: "Cover artwork for Relationship Compatibility Guide: Quizzes, Questions, and What to Talk About Next"
 ---
 
 <p>People search for relationship compatibility because they want a simple answer to a complicated question: is this person right for me? The honest answer is that compatibility is not one number. It is the way two people communicate, repair after conflict, share values, and handle the ordinary details of daily life. This guide brings every compatibility quiz and question set on Couple in Bond into one place and shows you how to use them together.</p>

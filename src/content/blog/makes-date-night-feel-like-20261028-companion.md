@@ -10,10 +10,6 @@ datePublished: "2026-10-28"
 dateModified: "2026-10-28"
 section: "Date night"
 slug: "makes-date-night-feel-like-20261028-companion"
-coverImage: "/assets/blog/dinner-wine-closeup-cover.jpg"
-coverImageAlt: "Wine glasses and small plates on a dark wooden restaurant table"
-coverImageCredit: "Joel Aguilar antonioflores89"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Table_of_wine_and_snacks_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Novelty is not an expensive venue. It is a change of context, and it can be produced cheaply on purpose."
 cardTitle: "What Makes a Date Night Feel Different From an Ordinary Evening"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What makes a date night feel like a real break from routine?", "date night advice", "couple date night ideas"]
 tags: ["What makes a date night feel like a real break from routine?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/makes-date-night-feel-like-20261028-companion-cover.jpg"
+coverImageAlt: "Cover artwork for What Makes a Date Night Feel Different From an Ordinary Evening"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A couple can drive forty minutes to a restaurant and have the same conversation they had at the kitchen table, about the same logistics, on the same tired frequency.</li><li>Change the place: somewhere neither of you has been, however small.</li><li>One honest test: could this evening have happened on any ordinary Tuesday? If it could, it was not a date.</li></ul></div>

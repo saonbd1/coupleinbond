@@ -23,6 +23,7 @@ draft: false
 keywords: ["What is the one tradition you would start this year if you could?", "seasonal advice", "couple seasonal ideas"]
 tags: ["What is the one tradition you would start this year if you could?", "seasonal advice", "couple seasonal ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for How to Invent a Tradition That Actually Sticks"
 coverImage: "/assets/blog/one-tradition-would-start-this-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for How to Invent a Tradition That Actually Sticks"
 ---

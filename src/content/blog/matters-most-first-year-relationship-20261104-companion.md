@@ -23,6 +23,7 @@ draft: false
 keywords: ["What matters most in the first year of a relationship?", "relationships advice", "couple relationships ideas"]
 tags: ["What matters most in the first year of a relationship?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for What Matters Most in the First Year Together"
 coverImage: "/assets/blog/matters-most-first-year-relationship-20261104-companion-cover.jpg"
 coverImageAlt: "Cover artwork for What Matters Most in the First Year Together"
 ---

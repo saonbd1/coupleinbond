@@ -10,10 +10,6 @@ datePublished: "2026-10-15"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: "small-habit-keeps-couple-feeling-20261015-companion"
-coverImage: "/assets/blog/balcony-plants-cover.jpg"
-coverImageAlt: "A small balcony filled with potted plants and a coffee cup"
-coverImageCredit: "Artur Aleksanian djan22"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Balcony_in_Kyiv_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "Grand gestures get remembered, but small habits get repeated. Here is how ordinary minutes keep two people feeling like a team."
 cardTitle: "Small Habits That Keep Couples Feeling Close"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What small habit keeps a couple feeling close?", "connection advice", "couple connection ideas"]
 tags: ["What small habit keeps a couple feeling close?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/small-habit-keeps-couple-feeling-20261015-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Small Habits That Keep Couples Feeling Close"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A big surprise happens a few times a year, but a small habit happens every single day.</li><li>Send a good-morning message before checking the news.</li><li>A gentle rule: pick one habit, not five. A single ritual you both enjoy will outlast a long list you both forget.</li></ul></div>

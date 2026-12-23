@@ -23,6 +23,7 @@ draft: false
 keywords: ["After a relationship that left you doubting yourself, what helps you rebuild fastest?", "relationships advice", "couple relationships ideas"]
 tags: ["After a relationship that left you doubting yourself, what helps you rebuild fastest?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for How to Heal After a Toxic Relationship: You Weren't Imagining It"
 coverImage: "/assets/blog/after-relationship-that-left-doubting-20261113-companion-cover.jpg"
 coverImageAlt: "Cover artwork for How to Heal After a Toxic Relationship: You Weren't Imagining It"
 ---

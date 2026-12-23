@@ -23,6 +23,7 @@ draft: false
 keywords: ["What does it mean to really listen to your partner?", "connection advice", "couple connection ideas"]
 tags: ["What does it mean to really listen to your partner?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for What Real Listening Looks Like in a Relationship"
 coverImage: "/assets/blog/mean-really-listen-partner-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for What Real Listening Looks Like in a Relationship"
 ---

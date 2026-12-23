@@ -10,10 +10,6 @@ datePublished: "2026-10-20"
 dateModified: "2026-10-21"
 section: "Relationships"
 slug: "keep-friendships-alive-while-relationship-20261020-companion"
-coverImage: "/assets/blog/brunch-overhead-cover.jpg"
-coverImageAlt: "An overhead view of a brunch table with hands reaching for food"
-coverImageCredit: "Ali Inay inayali"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Brunching_with_Friends_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "Friendships do not end in a decision. They end in a series of skipped dinners. Here is how couples keep both circles alive."
 cardTitle: "Friendships After Coupling: How to Keep Both Circles Alive"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["keeping friendships in a relationship", "partner and friends balance", "friendships after coupling"]
 tags: ["keeping friendships in a relationship", "partner and friends balance", "friendships after coupling"]
 asideHtml: ""
+coverImage: "/assets/blog/keep-friendships-alive-while-relationship-20261020-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Friendships After Coupling: How to Keep Both Circles Alive"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Friendships rarely end on purpose. They end by rescheduling.</li><li>Spontaneous friend time loses to couple comfort every time. Scheduled friend time survives.</li><li>A gentle rule: each partner keeps one protected night, and nobody reports back.</li></ul></div>

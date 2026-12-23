@@ -10,10 +10,6 @@ datePublished: "2026-08-14"
 dateModified: "2026-08-14"
 section: "Compatibility"
 slug: relationship-compatibility-questions-quiz
-coverImage: "/assets/blog/journaling-coffee-cover.jpg"
-coverImageAlt: "Hands writing in a journal beside coffee, photos, and a laptop"
-coverImageCredit: "Thought Catalog thoughtcatalog"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Journaling_over_coffee_(Unsplash).jpg"
 tag: "QUESTIONS"
 excerpt: "Twenty prompts for honest conversations about emotional safety, repair, values, and shared direction."
 cardTitle: "Relationship Compatibility Questions Quiz for Couples"
@@ -33,6 +29,8 @@ tags:
   - "relationship communication"
 asideHtml: |-
   <aside class="article-aside"><h2>Make space for the answer</h2><p>Choose a few prompts, put away the phones, and listen without rushing.</p><a href="../compatibility-quiz.html">Open the quiz →</a><a href="relationship-compatibility-guide.html">Read the Compatibility Guide →</a></aside>
+coverImage: "/assets/blog/relationship-compatibility-questions-quiz-cover.jpg"
+coverImageAlt: "Cover artwork for Relationship Compatibility Questions Quiz for Couples"
 ---
 
 <p>Many compatibility quizzes turn a relationship into a number. Numbers can feel simple, but relationships rarely stay simple for long. This relationship compatibility questions quiz gives you prompts that reveal how two people work together.</p><h2>Communication and emotional safety</h2><ol><li>What helps you feel heard?</li><li>How do you show that you need support?</li><li>What makes it easier to discuss a difficult feeling?</li><li>How do you prefer to receive feedback?</li><li>What topic is hardest for you to discuss?</li></ol><h2>Conflict and repair</h2><ol start="6"><li>What do you do when you feel hurt?</li><li>How can your partner tell that you need a pause?</li><li>What makes an apology feel sincere?</li><li>How do you want to return after an argument?</li><li>What does fair disagreement look like?</li></ol><p>The goal is not to create a rule for every future conflict. It is to learn each other’s repair language.</p>

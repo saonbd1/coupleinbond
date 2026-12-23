@@ -10,10 +10,6 @@ datePublished: "2026-10-21"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: "best-way-say-sorry-after-20261021-companion"
-coverImage: "/assets/blog/hug-winter-cover.jpg"
-coverImageAlt: "A couple hugging outdoors in winter coats"
-coverImageCredit: "freestocks.org freestocks"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Hugging_in_the_winter_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "Most silly fights are not resolved by winning the point but by repairing quickly. Here are word-for-word scripts for the five arguments couples have most often."
 cardTitle: "Repair Scripts: What to Say in the First Hour After a Fight"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["repair after a fight", "how to apologize properly", "couple conflict scripts"]
 tags: ["repair after a fight", "how to apologize properly", "couple conflict scripts"]
 asideHtml: ""
+coverImage: "/assets/blog/best-way-say-sorry-after-20261021-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Repair Scripts: What to Say in the First Hour After a Fight"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The first hour after a small fight matters more than the subject of the fight.</li><li>A good apology names the action, names the impact, avoids the word but, and offers one change.</li><li>A gentle rule: apologize for your part, not for their reaction. I snapped beats you made me snap.</li></ul></div>

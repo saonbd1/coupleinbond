@@ -10,10 +10,6 @@ datePublished: "2026-08-13"
 dateModified: "2026-08-13"
 section: "Valentine’s Day"
 slug: valentines-day-date-ideas-at-home
-coverImage: "/assets/blog/bouquet-cover.jpg"
-coverImageAlt: "A jug of pink and white flowers with a handwritten gift tag"
-coverImageCredit: "Leonardo Wong nardoleo"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Valentine%27s_bouquet_(Unsplash).jpg"
 tag: "VALENTINE’S"
 excerpt: "Warm, budget-friendly ideas for a romantic day that feels personal instead of performative."
 cardTitle: "Valentine’s Day Date Ideas at Home"
@@ -33,6 +29,8 @@ tags:
   - "romantic date at home"
 asideHtml: |-
   <aside class="article-aside"><h2>Make it playful</h2><p>Calculate a lighthearted match score, then let the real date begin with one good question.</p><a href="../calculator.html#calcBtn">Calculate your vibe →</a></aside>
+coverImage: "/assets/blog/valentines-day-date-ideas-at-home-cover.jpg"
+coverImageAlt: "Cover artwork for Valentine’s Day Date Ideas at Home"
 ---
 
 <p>At-home Valentine’s Day date ideas work best when they reflect the people in the room. If you both love food, cook something new. If you are tired, make the evening gentle. If you are long-distance, create a shared ritual over a call. Romance becomes easier when it is personal.</p><h2>Make dinner feel like an occasion</h2><p>Choose a simple menu together, play music before you start cooking, and give one person the job of making the table feel special. You can use takeout just as easily. The small detail that changes the mood is eating without multitasking.</p>

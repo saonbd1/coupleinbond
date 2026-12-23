@@ -10,10 +10,6 @@ datePublished: "2026-10-20"
 dateModified: "2026-10-21"
 section: "Relationships"
 slug: "makes-meeting-family-less-stressful-20261020-companion"
-coverImage: "/assets/blog/eating-together-cover.jpg"
-coverImageAlt: "A shared table with bread, salad, and bowls being passed between hands"
-coverImageCredit: "Chris Lawton chrislawton"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Eating_Together_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "Meeting the family is a milestone with high stakes. Here is what turns a nerve-wracking introduction into a warm one."
 cardTitle: "How to Make Meeting the Family Go Smoothly"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What makes meeting the family less stressful?", "relationships advice", "couple relationships ideas"]
 tags: ["What makes meeting the family less stressful?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/makes-meeting-family-less-stressful-20261020-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Make Meeting the Family Go Smoothly"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The instinct is to perform: dress sharper, talk smarter, bring the grandest gift.</li><li>Ask your partner for a briefing: names, stories, topics to avoid.</li><li>A gentle rule: learn three names and one story per person before you arrive. Remembered details beat rehearsed charm.</li></ul></div>

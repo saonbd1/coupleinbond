@@ -10,10 +10,6 @@ datePublished: "2026-10-18"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: "phones-be-banned-date-night-20261018-companion"
-coverImage: "/assets/blog/phone-beach-cover.jpg"
-coverImageAlt: "A hand holding a smartphone photographing a beach at dusk"
-coverImageCredit: "Jef Pawlikowski jefpawlikowski"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Phone_overseas._(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Strict bans backfire and loose intentions drift. Here is a three-tier phone policy for date night, plus a two-week experiment to find your tier."
 cardTitle: "A Phone Policy That Actually Works on Date Night"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["phone policy date night", "phones at dinner couple", "phone free date night"]
 tags: ["phone policy date night", "phones at dinner couple", "phone free date night"]
 asideHtml: ""
+coverImage: "/assets/blog/phones-be-banned-date-night-20261018-companion-cover.jpg"
+coverImageAlt: "Cover artwork for A Phone Policy That Actually Works on Date Night"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A face-down phone on the table lowers conversation quality even when nobody touches it.</li><li>All-or-nothing bans backfire, because the exceptions are real and unplanned.</li><li>A gentle rule: write the exceptions down before the evening, not during it.</li></ul></div>

@@ -10,10 +10,6 @@ datePublished: "2026-10-19"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: "keeps-spark-alive-long-relationship-20261019-companion"
-coverImage: "/assets/blog/wine-hands-cover.jpg"
-coverImageAlt: "A glass of wine held in soft focus with a partner in the background"
-coverImageCredit: "Chris Montgomery cwmonty"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Wine_Night_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "A month-long plan for couples who know each other well and want to keep finding new things. Small, repeatable questions beat grand gestures."
 cardTitle: "Keeping the Spark Alive: A 30-Day Curiosity Plan"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["keeping the spark alive", "curiosity in long term relationships", "30 day relationship challenge"]
 tags: ["keeping the spark alive", "curiosity in long term relationships", "30 day relationship challenge"]
 asideHtml: ""
+coverImage: "/assets/blog/keeps-spark-alive-long-relationship-20261019-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Keeping the Spark Alive: A 30-Day Curiosity Plan for Long-Term Couples"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A fading spark is usually a stopped conversation, not a stopped feeling.</li><li>Curiosity is renewable: there is always new information about a familiar person.</li><li>A gentle rule: ask one question a day you could not have answered last year.</li></ul></div>

@@ -23,6 +23,7 @@ draft: false
 keywords: ["When did you last learn something new about your partner?", "connection advice", "couple connection ideas"]
 tags: ["When did you last learn something new about your partner?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for Why Couples Stop Learning Each Other and How to Start Again"
 coverImage: "/assets/blog/last-learn-something-new-about-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for Why Couples Stop Learning Each Other and How to Start Again"
 ---

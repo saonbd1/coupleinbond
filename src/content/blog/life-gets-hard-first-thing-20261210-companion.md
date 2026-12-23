@@ -23,6 +23,7 @@ draft: false
 keywords: ["When life gets hard, what is the first thing you need from your partner?", "relationships advice", "couple relationships ideas"]
 tags: ["When life gets hard, what is the first thing you need from your partner?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for What Your Partner Needs When Life Breaks (And How to Give It)"
 coverImage: "/assets/blog/life-gets-hard-first-thing-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for What Your Partner Needs When Life Breaks (And How to Give It)"
 ---

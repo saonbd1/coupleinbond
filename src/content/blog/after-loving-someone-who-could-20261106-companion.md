@@ -23,6 +23,7 @@ draft: false
 keywords: ["After loving someone who could not open up, what helps you feel safe again?", "connection advice", "couple connection ideas"]
 tags: ["After loving someone who could not open up, what helps you feel safe again?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for When Calm Feels Suspicious: Healing After Emotional Unavailability"
 coverImage: "/assets/blog/after-loving-someone-who-could-20261106-companion-cover.jpg"
 coverImageAlt: "Cover artwork for When Calm Feels Suspicious: Healing After Emotional Unavailability"
 ---

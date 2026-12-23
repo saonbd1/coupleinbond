@@ -10,10 +10,6 @@ datePublished: "2026-10-14"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: "makes-feel-most-appreciated-relationship-20261014-companion"
-coverImage: "/assets/blog/writing-note-cover.jpg"
-coverImageAlt: "A person writing in a notebook beside a mug on a wooden table"
-coverImageCredit: "Unseen Studio"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Person_writing_on_brown_wooden_table_near_white_ceramic_mug.jpg"
 tag: "CONNECTION"
 excerpt: "Everyone wants to feel noticed, but not every thank-you lands the same way. Here is what turns routine gratitude into something your partner actually feels."
 cardTitle: "What Makes Appreciation Feel Real in a Relationship"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What makes you feel most appreciated in a relationship?", "connection advice", "couple connection ideas"]
 tags: ["What makes you feel most appreciated in a relationship?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/makes-feel-most-appreciated-relationship-20261014-companion-cover.jpg"
+coverImageAlt: "Cover artwork for What Makes Appreciation Feel Real in a Relationship"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Thanks for everything is easy to say and easy to forget.</li><li>Say thank you for one specific thing every day.</li><li>A gentle rule: name the action, not just the feeling. What your partner did matters more than how nice they are.</li></ul></div>

@@ -23,6 +23,7 @@ draft: false
 keywords: ["Which habit makes your relationship feel most secure?", "connection advice", "couple connection ideas"]
 tags: ["Which habit makes your relationship feel most secure?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for Secure Attachment Is Not a Type. It's a Maintenance Schedule"
 coverImage: "/assets/blog/habit-makes-relationship-feel-most-20261116-companion-cover.jpg"
 coverImageAlt: "Cover artwork for Secure Attachment Is Not a Type. It's a Maintenance Schedule"
 ---

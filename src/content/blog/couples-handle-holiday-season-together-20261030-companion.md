@@ -10,10 +10,6 @@ datePublished: "2026-10-30"
 dateModified: "2026-10-30"
 section: "Seasonal"
 slug: "couples-handle-holiday-season-together-20261030-companion"
-coverImage: "/assets/blog/christmas-flatlay-cover.jpg"
-coverImageAlt: "Christmas decorations, a heart ornament, and twine arranged on wood"
-coverImageCredit: "Annie Spratt anniespratt"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Christmas_decorations_in_flatlay_(Unsplash).jpg"
 tag: "SEASONAL"
 excerpt: "Holiday friction is rarely about the holidays. It is about two plans, two families, and far too little notice. Here is how to sort it early."
 cardTitle: "How Couples Get Through the Holiday Season Without Turning on Each Other"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["How should couples handle the holiday season together?", "seasonal advice", "couple seasonal ideas"]
 tags: ["How should couples handle the holiday season together?", "seasonal advice", "couple seasonal ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/couples-handle-holiday-season-together-20261030-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How Couples Get Through the Holiday Season Without Turning on Each Other"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Nobody fights about the turkey.</li><li>Which relatives, in which order, and for how many hours.</li><li>A fair rule: the plan is agreed by the first of December, and any change after that costs whoever proposes it something.</li></ul></div>

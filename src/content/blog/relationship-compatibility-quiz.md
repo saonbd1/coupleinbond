@@ -10,10 +10,6 @@ datePublished: "2026-08-14"
 dateModified: "2026-08-14"
 section: "Compatibility"
 slug: relationship-compatibility-quiz
-coverImage: "/assets/blog/silhouette-beach-cover.jpg"
-coverImageAlt: "Silhouette of a couple standing together on a beach at sunset"
-coverImageCredit: "Jeremy Bishop tidesinourveins"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Happily_ever_after_(Unsplash).jpg"
 tag: "COMPATIBILITY"
 excerpt: "Use a playful quiz to notice values, communication, effort, and the questions worth asking next."
 cardTitle: "Relationship Compatibility Quiz: A Better Way to Start the Conversation"
@@ -33,6 +29,8 @@ tags:
   - "relationship reflection"
 asideHtml: |-
   <aside class="article-aside"><h2>Keep the conversation going</h2><p>Take a playful quiz, then choose one answer to discuss with care.</p><a href="../compatibility-quiz.html">Try the compatibility quiz →</a><a href="relationship-compatibility-guide.html">Read the Compatibility Guide →</a></aside>
+coverImage: "/assets/blog/relationship-compatibility-quiz-cover.jpg"
+coverImageAlt: "Cover artwork for Relationship Compatibility Quiz: A Better Way to Start the Conversation"
 ---
 
 <p>People often search for a relationship compatibility quiz when they want a simple answer to a complicated question: are we a good match? A quiz can help you slow down and notice communication, daily habits, conflict, values, and future plans.</p><h2>What does a compatibility quiz measure?</h2><p>A thoughtful quiz focuses on patterns rather than surface similarities. You do not need every hobby in common. You need a way to understand each other when your preferences differ.</p>

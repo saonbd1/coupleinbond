@@ -23,6 +23,7 @@ draft: false
 keywords: ["What builds trust fastest in a new relationship?", "relationships advice", "couple relationships ideas"]
 tags: ["What builds trust fastest in a new relationship?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for What Builds Trust Fastest in a New Relationship"
 coverImage: "/assets/blog/builds-trust-fastest-new-relationship-20261106-companion-cover.jpg"
 coverImageAlt: "Cover artwork for What Builds Trust Fastest in a New Relationship"
 ---

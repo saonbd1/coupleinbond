@@ -10,10 +10,6 @@ datePublished: "2026-10-04"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: "best-surprise-date-idea-20261004-companion"
-coverImage: "/assets/blog/tulips-love-cover.jpg"
-coverImageAlt: "A bunch of tulips lying beside a handwritten note that reads love"
-coverImageCredit: "Brigitte Tohm brigittetohm"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Tulips_from_a_lover_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Surprises show you pay attention. Here is the unexpected date that will make your partner light up."
 cardTitle: "Surprise Date Ideas Your Partner Will Love"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What is the best surprise date idea?", "date night advice", "couple date night ideas"]
 tags: ["What is the best surprise date idea?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/best-surprise-date-idea-20261004-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Surprise Date Ideas Your Partner Will Love"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The surprise itself matters less than what it proves: I notice you when you are not performing.</li><li>A secret picnic at a spot they mentioned weeks ago.</li><li>A gentle rule: the best surprise references something they said, not something you bought.</li></ul></div>

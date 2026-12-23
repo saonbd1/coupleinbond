@@ -10,10 +10,6 @@ datePublished: "2026-10-11"
 dateModified: "2026-10-21"
 section: "Connection"
 slug: "quality-time-mean-20261011-companion"
-coverImage: "/assets/blog/couple-beach-wide-cover.jpg"
-coverImageAlt: "A couple walking along a wide, empty beach"
-coverImageCredit: "Scott Webb scottwebb"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Couple_on_the_beach_(Unsplash).jpg"
 tag: "CONNECTION"
 excerpt: "Being in the same room is not the same as being together. Here is what quality time looks like when both people are fully present."
 cardTitle: "What Quality Time Really Means for Couples"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What does quality time mean to you?", "connection advice", "couple connection ideas"]
 tags: ["What does quality time mean to you?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/quality-time-mean-20261011-companion-cover.jpg"
+coverImageAlt: "Cover artwork for What Quality Time Really Means for Couples"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>You can spend an entire evening beside someone and still feel alone, if one of you is scrolling and the other is waiting to be noticed.</li><li>Phones in a drawer, eyes up, for one full hour.</li><li>A gentle rule: one screen-free hour together beats three distracted hours apart in the same house.</li></ul></div>

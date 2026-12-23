@@ -23,6 +23,7 @@ draft: false
 keywords: ["What makes a staycation feel like a real getaway?", "date night advice", "couple date night ideas"]
 tags: ["What makes a staycation feel like a real getaway?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for How to Make a Staycation Feel Like a Vacation"
 coverImage: "/assets/blog/makes-staycation-feel-like-real-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for How to Make a Staycation Feel Like a Vacation"
 ---

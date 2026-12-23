@@ -10,10 +10,6 @@ datePublished: "2026-10-21"
 dateModified: "2026-10-21"
 section: "Relationships"
 slug: "couple-talk-about-future-20261021-companion"
-coverImage: "/assets/blog/hill-sunset-cover.jpg"
-coverImageAlt: "A couple kissing on a hilltop at sunset"
-coverImageCredit: "Pablo Heimplatz pabloheimplatz"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Kissing_during_the_sunset_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "Future talk can feel exciting or scary depending on the timing. Here is how to turn someday into a real plan without pressure."
 cardTitle: "When Should Couples Start Talking About the Future"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["When should a couple talk about the future?", "relationships advice", "couple relationships ideas"]
 tags: ["When should a couple talk about the future?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/couple-talk-about-future-20261021-companion-cover.jpg"
+coverImageAlt: "Cover artwork for When Should Couples Start Talking About the Future"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The mistake is not talking about the future.</li><li>Values first: what does a good life look like to each of you.</li><li>A gentle rule: share dreams before demanding plans. Direction first, destination later.</li></ul></div>

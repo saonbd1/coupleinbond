@@ -10,10 +10,6 @@ datePublished: "2026-10-01"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: best-rainy-day-date-20261001-companion
-coverImage: "/assets/blog/rainy-umbrella-cover.jpg"
-coverImageAlt: "A couple walking away from camera under one umbrella in cold weather"
-coverImageCredit: "Pavel Badrtdinov pavelbadrtdinov"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Couple_sharing_umbrella_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Rain cancels plans but creates possibilities. Here is the rainy-day date that turns gray weather into a memory."
 cardTitle: "Cozy Rainy-Day Date Ideas for Couples"
@@ -33,6 +29,8 @@ tags:
   - "date night advice"
   - "couple date night ideas"
 asideHtml: ""
+coverImage: "/assets/blog/best-rainy-day-date-20261001-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Cozy Rainy-Day Date Ideas for Couples"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Rain gives couples permission to slow down without guilt.</li><li>Cafe hopping: three cafes, one shared dessert at each.</li><li>A gentle rule: match the day&#x27;s energy instead of fighting it. Slow weather, slow date.</li></ul></div>

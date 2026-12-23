@@ -10,10 +10,6 @@ datePublished: "2026-10-30"
 dateModified: "2026-10-30"
 section: "Relationships"
 slug: "hardest-part-long-distance-relationship-20261030-companion"
-coverImage: "/assets/blog/phone-sunset-cover.jpg"
-coverImageAlt: "A man on a phone call outdoors at sunset with warm lens flare"
-coverImageCredit: "Søren Astrup Jørgensen sorenastrup664"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:On_the_phone_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "Miles test a relationship in ways closeness never does. Here is how to handle the part of long distance that hurts most."
 cardTitle: "How to Survive the Hardest Part of Long Distance"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What is the hardest part of a long-distance relationship?", "relationships advice", "couple relationships ideas"]
 tags: ["What is the hardest part of a long-distance relationship?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/hardest-part-long-distance-relationship-20261030-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Survive the Hardest Part of Long Distance"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Long distance hurts in a specific place for each couple.</li><li>A daily window that belongs only to you two, however short.</li><li>A gentle rule: never go to sleep angry across time zones. Resolve it or schedule it, but do not let miles add silence to hurt.</li></ul></div>

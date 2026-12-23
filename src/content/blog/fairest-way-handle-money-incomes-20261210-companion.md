@@ -23,6 +23,7 @@ draft: false
 keywords: ["What is the fairest way to handle money when incomes are unequal?", "relationships advice", "couple relationships ideas"]
 tags: ["What is the fairest way to handle money when incomes are unequal?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for How to Split Money Fairly When Incomes Are Not Equal"
 coverImage: "/assets/blog/fairest-way-handle-money-incomes-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for How to Split Money Fairly When Incomes Are Not Equal"
 ---

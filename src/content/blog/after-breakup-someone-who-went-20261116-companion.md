@@ -23,6 +23,7 @@ draft: false
 keywords: ["After a breakup with someone who went quiet, what do you find yourself wondering most?", "relationships advice", "couple relationships ideas"]
 tags: ["After a breakup with someone who went quiet, what do you find yourself wondering most?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for Do Avoidants Miss You After a Breakup? What the Silence Won't Tell You"
 coverImage: "/assets/blog/after-breakup-someone-who-went-20261116-companion-cover.jpg"
 coverImageAlt: "Cover artwork for Do Avoidants Miss You After a Breakup? What the Silence Won't Tell You"
 ---

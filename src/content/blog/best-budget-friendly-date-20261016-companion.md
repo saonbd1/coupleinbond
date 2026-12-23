@@ -10,10 +10,6 @@ datePublished: "2026-10-16"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: "best-budget-friendly-date-20261016-companion"
-coverImage: "/assets/blog/picnic-basket-cover.jpg"
-coverImageAlt: "A picnic basket on a red checkered tablecloth outdoors"
-coverImageCredit: "Bonnie Kittle bonniekdesign"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Picnic_basket_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Romance does not need a big budget. Here is the simple, cheap date that still feels like a real occasion."
 cardTitle: "Best Budget Dates That Still Feel Special"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What is the best budget-friendly date?", "date night advice", "couple date night ideas"]
 tags: ["What is the best budget-friendly date?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/best-budget-friendly-date-20261016-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Best Budget Dates That Still Feel Special"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Ask couples about their favorite date ever and the answer is rarely the priciest.</li><li>Sunset walk plus street food: golden hour does the decorating.</li><li>A gentle rule: spend planning, not money. An hour of thought beats a hundred dollars of default.</li></ul></div>

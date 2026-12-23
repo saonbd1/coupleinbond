@@ -23,6 +23,7 @@ draft: false
 keywords: ["How do you repair after a fight that had no winner?", "relationships advice", "couple relationships ideas"]
 tags: ["How do you repair after a fight that had no winner?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for How to Repair After a Fight That Solved Nothing"
 coverImage: "/assets/blog/repair-after-fight-that-had-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for How to Repair After a Fight That Solved Nothing"
 ---

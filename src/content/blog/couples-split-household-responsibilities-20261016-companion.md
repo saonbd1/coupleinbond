@@ -10,10 +10,6 @@ datePublished: "2026-10-16"
 dateModified: "2026-10-21"
 section: "Relationships"
 slug: "couples-split-household-responsibilities-20261016-companion"
-coverImage: "/assets/blog/chores-pots-cover.jpg"
-coverImageAlt: "A shelf of well-used cooking pots and pans"
-coverImageCredit: "Scott Umstattd scott_umstattd"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Chores_in_the_morning_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "Dishes and laundry have ended more peace than anyone admits. Here is the system that keeps home life fair without scorekeeping."
 cardTitle: "How Couples Should Split Household Work Fairly"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["How should couples split household responsibilities?", "relationships advice", "couple relationships ideas"]
 tags: ["How should couples split household responsibilities?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/couples-split-household-responsibilities-20261016-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How Couples Should Split Household Work Fairly"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Couples fight about chores because the real grievance is rarely the dishes.</li><li>Write down every task, then claim by preference, not by default.</li><li>A gentle rule: whoever cares less about how it is done should do it the other&#x27;s way cheerfully, or trade the task.</li></ul></div>

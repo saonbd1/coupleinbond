@@ -10,10 +10,6 @@ datePublished: "2026-10-02"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: best-way-end-perfect-date-20261002-companion
-coverImage: "/assets/blog/restaurant-dusk-cover.jpg"
-coverImageAlt: "A warmly lit restaurant interior at dusk with tables and bokeh light"
-coverImageCredit: "Patryk Sobczak patryksobczak"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Restaurant_at_dusk_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Endings shape memories. Here is the closing moment that turns a good date into one you talk about for weeks."
 cardTitle: "How to End a Perfect Date Night"
@@ -33,6 +29,8 @@ tags:
   - "date night advice"
   - "couple date night ideas"
 asideHtml: ""
+coverImage: "/assets/blog/best-way-end-perfect-date-20261002-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to End a Perfect Date Night"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Psychologists found that people judge experiences by their peak and their ending, not their average.</li><li>A long walk home with no destination and no rush.</li><li>A gentle rule: never end a good date in a hurry. The last thirty minutes write the memory.</li></ul></div>

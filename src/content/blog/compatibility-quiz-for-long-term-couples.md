@@ -10,10 +10,6 @@ datePublished: "2026-08-14"
 dateModified: "2026-08-14"
 section: "Compatibility"
 slug: compatibility-quiz-for-long-term-couples
-coverImage: "/assets/blog/elderly-hands-cover.jpg"
-coverImageAlt: "Black and white close-up of two ringed hands interlocked"
-coverImageCredit: "Sweet Ice Cream Photography sweeticecreamphotography"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Groom_touching_wedding_band_(Unsplash).jpg"
 tag: "LONG-TERM LOVE"
 excerpt: "A gentle check-in for couples who want to make room for change, affection, shared work, and fresh curiosity."
 cardTitle: "Compatibility Quiz for Long-Term Couples: Reconnect"
@@ -33,6 +29,8 @@ tags:
   - "couple reconnection"
 asideHtml: |-
   <aside class="article-aside"><h2>Stay curious</h2><p>Ask what has changed, listen closely, and choose one kind action.</p><a href="../compatibility-quiz.html">Take the quiz →</a><a href="relationship-compatibility-guide.html">Read the Compatibility Guide →</a></aside>
+coverImage: "/assets/blog/compatibility-quiz-for-long-term-couples-cover.jpg"
+coverImageAlt: "Cover artwork for Compatibility Quiz for Long-Term Couples: Check the Connection You Keep Building"
 ---
 
 <p>Long-term couples often know each other’s routines so well that they stop asking new questions. That familiarity can feel safe. It can also make the relationship run on autopilot.</p><h2>Ten questions for a meaningful check-in</h2><ol><li>What has changed in your life since our last real check-in?</li><li>When do you feel most understood by me?</li><li>Which part of our daily routine feels heavy?</li><li>Where do you want more independence?</li><li>What do you want us to protect?</li><li>How do we handle conflict now?</li><li>Which future plan needs a clearer conversation?</li><li>What kind of affection feels meaningful today?</li><li>What have we learned as a team?</li><li>What small moment would help us feel closer this week?</li></ol><h2>Compatibility is not the same as sameness</h2><p>Long-term couples can remain different in personality, energy, hobbies, and opinions. The key issue is whether the relationship still has room for both people.</p>

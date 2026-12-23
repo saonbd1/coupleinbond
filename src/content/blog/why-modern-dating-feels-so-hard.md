@@ -10,10 +10,6 @@ datePublished: "2026-08-13"
 dateModified: "2026-08-13"
 section: "Dating"
 slug: why-modern-dating-feels-so-hard
-coverImage: "/assets/blog/coffee-cups-ground-cover.jpg"
-coverImageAlt: "Two takeaway coffee cups resting side by side on the ground"
-coverImageCredit: "Takahiro Sakamoto takahiro"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Always,_Together_(Unsplash).jpg"
 tag: "DATING"
 excerpt: "A steadier way to think about dating-app fatigue, uncertainty, and the pressure to decide quickly."
 cardTitle: "Why Modern Dating Feels So Hard"
@@ -33,6 +29,8 @@ tags:
   - "dating app fatigue"
 asideHtml: |-
   <aside class="article-aside"><h2>Keep your center</h2><p>A fun calculator can be a light break, but no score can decide whether someone is right for you.</p><a href="../calculator.html#calcBtn">Try it for fun →</a></aside>
+coverImage: "/assets/blog/why-modern-dating-feels-so-hard-cover.jpg"
+coverImageAlt: "Cover artwork for Why Modern Dating Feels So Hard"
 ---
 
 <p>Modern dating asks people to hold a lot at once: attraction, safety, uncertainty, communication, timing, and the fear of choosing badly. Dating apps can make meeting people easier while also increasing the feeling that there is always another option one swipe away.</p><h2>The pressure to know too soon</h2><p>A first date rarely gives enough information for a life decision. It only needs to answer a smaller question: “Would I enjoy one more conversation?” Replacing certainty with curiosity can make the process feel less like an audition.</p>

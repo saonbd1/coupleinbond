@@ -23,6 +23,7 @@ draft: false
 keywords: ["When you and your partner feel like roommates, what brings the warmth back?", "connection advice", "couple connection ideas"]
 tags: ["When you and your partner feel like roommates, what brings the warmth back?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for Roommate Syndrome: How to Reconnect Emotionally When Love Runs on Logistics"
 coverImage: "/assets/blog/partner-feel-like-roommates-brings-20261113-companion-cover.jpg"
 coverImageAlt: "Cover artwork for Roommate Syndrome: How to Reconnect Emotionally When Love Runs on Logistics"
 ---

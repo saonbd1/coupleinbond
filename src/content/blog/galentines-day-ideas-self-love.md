@@ -10,10 +10,6 @@ datePublished: "2026-08-13"
 dateModified: "2026-08-13"
 section: "Friendship"
 slug: galentines-day-ideas-self-love
-coverImage: "/assets/blog/coffee-toast-cover.jpg"
-coverImageAlt: "Three friends toasting with coffee cups over a table"
-coverImageCredit: "Nathan Dumlao nate_dumlao"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Coffee_and_Friends_(Unsplash).jpg"
 tag: "FRIENDSHIP"
 excerpt: "Brunch, care packages, honest check-ins, and other ways to celebrate the people who keep you going."
 cardTitle: "Galentine’s Day Ideas for Friendship and Self-Love"
@@ -33,6 +29,8 @@ tags:
   - "self-love ideas"
 asideHtml: |-
   <aside class="article-aside"><h2>Celebrate every kind of love</h2><p>Try a lighthearted score for yourself, a friend, or anyone who deserves a little joy.</p><a href="../calculator.html#calcBtn">Try the calculator →</a></aside>
+coverImage: "/assets/blog/galentines-day-ideas-self-love-cover.jpg"
+coverImageAlt: "Cover artwork for Galentine’s Day Ideas for Friendship and Self-Love"
 ---
 
 <p>Galentine’s Day is commonly observed on February 13, the day before Valentine’s Day. It can be a brunch, a group call, a care package, or a quiet note to someone who has helped you through a difficult season. The best plan is the one that makes friendship easier to feel.</p><h2>Plan a low-pressure gathering</h2><p>Invite friends to bring one food, one story, and one song. Keep the dress code comfortable. You can host brunch, order something together, or meet at a park. The point is not to stage a perfect event; it is to give people a reason to be in the same room.</p>

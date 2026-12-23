@@ -10,10 +10,6 @@ datePublished: "2026-10-18"
 dateModified: "2026-10-21"
 section: "Relationships"
 slug: "keep-friendships-alive-while-relationship-20261018-companion"
-coverImage: "/assets/blog/friends-outdoors-cover.jpg"
-coverImageAlt: "Three friends standing outdoors talking together"
-coverImageCredit: "Alexis Brown alexisrbrown"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Young_people_in_conversation_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "New love can quietly swallow old friendships. Here is how couples protect the friendships that matter without neglecting each other."
 cardTitle: "How to Keep Friendships Alive in a Relationship"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["How do you keep friendships alive while in a relationship?", "relationships advice", "couple relationships ideas"]
 tags: ["How do you keep friendships alive while in a relationship?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/keep-friendships-alive-while-relationship-20261018-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Keep Friendships Alive in a Relationship"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Nobody plans to lose friends to a relationship.</li><li>One protected friend night each, every week or two.</li><li>A gentle rule: friendships die from drift, not decisions. A recurring date defends them.</li></ul></div>

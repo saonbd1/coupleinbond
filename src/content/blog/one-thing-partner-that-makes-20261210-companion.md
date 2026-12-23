@@ -23,6 +23,7 @@ draft: false
 keywords: ["What is the one thing your partner does that makes you feel chosen?", "connection advice", "couple connection ideas"]
 tags: ["What is the one thing your partner does that makes you feel chosen?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImageAlt: "Cover artwork for The Quiet Proof You Are Still the One They Would Choose"
 coverImage: "/assets/blog/one-thing-partner-that-makes-20261210-companion-cover.jpg"
 coverImageAlt: "Cover artwork for The Quiet Proof You Are Still the One They Would Choose"
 ---

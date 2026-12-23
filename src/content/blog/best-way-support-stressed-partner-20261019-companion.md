@@ -10,10 +10,6 @@ datePublished: "2026-10-19"
 dateModified: "2026-10-21"
 section: "Relationships"
 slug: "best-way-support-stressed-partner-20261019-companion"
-coverImage: "/assets/blog/forehead-kiss-cover.jpg"
-coverImageAlt: "A couple sharing a forehead kiss in woodland light"
-coverImageCredit: "João Silas joaosilas"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Forehead_kiss_in_the_forest_(Unsplash).jpg"
 tag: "RELATIONSHIPS"
 excerpt: "When someone you love is stressed, good intentions can miss the mark. Here is the support that actually lands."
 cardTitle: "How to Support a Stressed Partner the Right Way"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["What is the best way to support a stressed partner?", "relationships advice", "couple relationships ideas"]
 tags: ["What is the best way to support a stressed partner?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/best-way-support-stressed-partner-20261019-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Support a Stressed Partner the Right Way"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The biggest support mistake is giving what you would want instead of what they need.</li><li>Listen fully without fixing: reflect, do not redirect.</li><li>A gentle rule: comfort first, solutions only on request. Fixing uninvited feels like criticism.</li></ul></div>

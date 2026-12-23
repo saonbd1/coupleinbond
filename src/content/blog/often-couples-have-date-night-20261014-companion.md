@@ -10,10 +10,6 @@ datePublished: "2026-10-14"
 dateModified: "2026-10-21"
 section: "Date night"
 slug: "often-couples-have-date-night-20261014-companion"
-coverImage: "/assets/blog/calendar-cover.jpg"
-coverImageAlt: "An open monthly planner showing a grid of dates"
-coverImageCredit: "Eric Rothermel erothermel"
-coverImageCreditUrl: "https://commons.wikimedia.org/wiki/File:Monthly_schedule_(Unsplash).jpg"
 tag: "DATE NIGHT"
 excerpt: "Dating should not stop when commitment starts. Here is the rhythm that keeps two people dating each other for decades."
 cardTitle: "How Often Should Couples Have Date Night"
@@ -27,6 +23,8 @@ draft: false
 keywords: ["How often should couples have date night?", "date night advice", "couple date night ideas"]
 tags: ["How often should couples have date night?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/often-couples-have-date-night-20261014-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How Often Should Couples Have Date Night"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Waiting for the mood to strike means waiting forever, because busy seasons never end on their own.</li><li>Weekly micro-dates: coffee, walks, twenty focused minutes.</li><li>A gentle rule: schedule the next date before the current one ends. Momentum protects romance.</li></ul></div>
