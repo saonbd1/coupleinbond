@@ -6,11 +6,7 @@ window.COUPLE_POLL_DATA = [
     title: "What kind of date night sounds best this week?",
     description: "A quick date-night poll for couples deciding whether to stay in, go out, or make room for a little spontaneity.",
     intro: "Date night does not need to be elaborate to feel meaningful. This poll is a small prompt for noticing what kind of energy you both want this week.",
-<<<<<<< Updated upstream
-    related: ["habit-makes-relationship-feel-most-20261116", "after-relationship-that-left-doubting-20261113"],
-=======
     related: ["makes-staycation-feel-like-real-20261210", "best-low-effort-date-night-20261210"],
->>>>>>> Stashed changes
     options: ["A cozy night at home", "An unplanned adventure", "A long dinner and good conversation", "A little of everything"]
   },
   {
@@ -20,11 +16,7 @@ window.COUPLE_POLL_DATA = [
     title: "What helps two people feel most connected?",
     description: "Vote on the everyday relationship habits that help couples feel close, understood, and emotionally present.",
     intro: "Connection can grow through grand gestures, but it is often shaped by ordinary moments. Use this poll to compare the small things that matter to you.",
-<<<<<<< Updated upstream
-    related: ["habit-makes-relationship-feel-most-20261116", "after-relationship-that-left-doubting-20261113"],
-=======
     related: ["makes-staycation-feel-like-real-20261210", "best-low-effort-date-night-20261210"],
->>>>>>> Stashed changes
     options: ["Small acts of care", "Uninterrupted conversation", "Shared goals", "Laughing together"]
   },
   {
@@ -462,9 +454,6 @@ window.COUPLE_POLL_DATA = [
     options: ["Missing everyday moments", "Trusting across distance", "Scheduling around time zones", "Feeling left out of daily life"]
   },
   {
-<<<<<<< Updated upstream
-    id: "handle-wanting-different-amounts-time-20261102",
-=======
     id: "matters-most-first-year-relationship-20261210",
     topic: "relationships",
     label: "Relationships",
@@ -486,7 +475,6 @@ window.COUPLE_POLL_DATA = [
   },
   {
     id: "handle-wanting-different-amounts-time-20261210",
->>>>>>> Stashed changes
     topic: "relationships",
     label: "Relationships",
     title: "How do you handle wanting different amounts of time apart?",
@@ -496,130 +484,12 @@ window.COUPLE_POLL_DATA = [
     options: ["Schedule the alone time like anything else", "One shared day, one separate day", "Ask what the space is for, then agree", "Say honestly that the gap is hurting us"]
   },
   {
-<<<<<<< Updated upstream
-    id: "far-ahead-date-night-be-20261104",
-=======
     id: "far-ahead-date-night-be-20261210",
->>>>>>> Stashed changes
     topic: "date-night",
     label: "Date night",
     title: "How far ahead should date night be planned?",
     description: "Vote on how much notice a good date night actually needs.",
     intro: "Some couples need a plan on the calendar and others need the possibility of one. This poll compares the two instincts.",
-<<<<<<< Updated upstream
-    related: ["matters-most-first-year-relationship-20261104", "date-night-mood"],
-    options: ["Booked weeks in advance", "Decided that morning", "A standing weekly night, planned later", "Spontaneous, whenever the evening opens up"]
-  },
-  {
-    id: "matters-most-first-year-relationship-20261104",
-    topic: "relationships",
-    label: "Relationships",
-    title: "What matters most in the first year of a relationship?",
-    description: "Vote on the foundation that matters most when two people are still learning each other.",
-    intro: "The first year is equal parts exciting and uncertain. This poll asks which foundation helps a new relationship grow steady roots.",
-    related: ["far-ahead-date-night-be-20261104", "date-night-mood"],
-    options: ["Honest communication", "Shared values", "Patience with flaws", "Fun and adventure"]
-  },
-  {
-    id: "builds-trust-fastest-new-relationship-20261106",
-    topic: "relationships",
-    label: "Relationships",
-    title: "What builds trust fastest in a new relationship?",
-    description: "Vote on the behavior that builds trust fastest in a new relationship, from keeping small promises to admitting mistakes within the hour.",
-    intro: "Trust is earned in drops and lost in buckets. This poll asks which early behavior convinces you that someone is worth trusting.",
-    related: ["after-loving-someone-who-could-20261106", "date-night-mood"],
-    options: ["Keeping small promises", "Being open about the past", "Showing up consistently", "Admitting mistakes quickly"]
-  },
-  {
-    id: "after-loving-someone-who-could-20261106",
-    topic: "connection",
-    label: "Connection",
-    title: "After loving someone who could not open up, what helps you feel safe again?",
-    description: "Vote on what restores your sense of safety after loving someone who could not open up, from going slowly with new people to trusting your instincts again.",
-    intro: "Loving someone who keeps their inner world locked teaches you to expect very little. This poll asks what helps you feel safe with people again afterwards.",
-    related: ["builds-trust-fastest-new-relationship-20261106", "date-night-mood"],
-    options: ["Going slowly with new people", "Trusting my own instincts again", "Saying my needs out loud early", "Time alone to rebuild"]
-  },
-  {
-    id: "trust-has-worn-thin-relationship-20261109",
-    topic: "relationships",
-    label: "Relationships",
-    title: "When trust has worn thin in a relationship, what restores it fastest?",
-    description: "Vote on what restores trust fastest after a season of distance, and see which repair other couples rate highest: kept promises, honest talks, or consistency.",
-    intro: "Trust rarely breaks in one dramatic moment. More often it thins out through months of small absences. This poll asks what restores it once it has worn thin.",
-    related: ["kind-date-night-relationship-need-20261109", "date-night-mood"],
-    options: ["Small promises kept visibly", "One honest conversation about the distance", "Consistent presence without pressure", "Changing the pattern that caused it"]
-  },
-  {
-    id: "kind-date-night-relationship-need-20261109",
-    topic: "date-night",
-    label: "Date night",
-    title: "What kind of date night does your relationship need right now?",
-    description: "Vote on the kind of date night your relationship needs right now, whether that is novelty, a comfort repeat, pure play, or a quiet deep-talk evening.",
-    intro: "Date nights are not interchangeable: some weeks need novelty, some need comfort, and some need pure laughter. This poll asks which kind your relationship needs right now.",
-    related: ["trust-has-worn-thin-relationship-20261109", "date-night-mood"],
-    options: ["Something completely new", "A comfort repeat of a favorite", "Pure play and laughter", "A quiet deep-talk evening"]
-  },
-  {
-    id: "unconditional-love-mean-20261111",
-    topic: "connection",
-    label: "Connection",
-    title: "What does unconditional love mean to you?",
-    description: "Vote on what unconditional love should mean in a healthy relationship: accepting a partner fully, weathering hard seasons, or keeping love with boundaries.",
-    intro: "Unconditional love gets described as the highest form of love and, just as often, as an excuse for accepting poor treatment. This poll asks which version you believe in.",
-    related: ["hardest-relationship-pattern-moment-hurts-20261111", "date-night-mood"],
-    options: ["Accepting a partner as they are", "Staying through hard seasons", "Love without keeping score", "Love with boundaries intact"]
-  },
-  {
-    id: "hardest-relationship-pattern-moment-hurts-20261111",
-    topic: "relationships",
-    label: "Relationships",
-    title: "In your hardest relationship pattern, which moment hurts the most?",
-    description: "Vote on the moment where the anxious-avoidant push-pull tends to snap, from pursuit meeting distance to silence that lasts days after a fight.",
-    intro: "Some couples repeat a loop for months: one moves closer, the other steps back, and both end up hurt. This poll asks where the loop tends to snap for you.",
-    related: ["unconditional-love-mean-20261111", "date-night-mood"],
-    options: ["When I reach out and get distance back", "When I need space and get pursuit", "When a small talk turns into a test", "When the silence after a fight lasts for days"]
-  },
-  {
-    id: "after-relationship-that-left-doubting-20261113",
-    topic: "relationships",
-    label: "Relationships",
-    title: "After a relationship that left you doubting yourself, what helps you rebuild fastest?",
-    description: "Vote on the first step that actually helps after a relationship that left you doubting yourself, from firm boundaries to writing down what happened.",
-    intro: "Some relationships end and leave a second injury behind: doubt about your own judgment. This poll asks what has helped you rebuild after one.",
-    related: ["partner-feel-like-roommates-brings-20261113", "date-night-mood"],
-    options: ["Rebuilding daily routines", "Talking it through with someone safe", "Writing down what actually happened", "Holding firm no-contact boundaries"]
-  },
-  {
-    id: "partner-feel-like-roommates-brings-20261113",
-    topic: "connection",
-    label: "Connection",
-    title: "When you and your partner feel like roommates, what brings the warmth back?",
-    description: "Vote on what brings the warmth back when you and your partner feel like roommates, and pick the reconnection habit you would actually keep.",
-    intro: "Every long relationship passes through a season where the logistics are handled and the closeness is not. This poll asks what has brought the warmth back for you.",
-    related: ["after-relationship-that-left-doubting-20261113", "date-night-mood"],
-    options: ["One real conversation a week", "A shared new experience", "Physical affection without an agenda", "A planned night with no errands talk"]
-  },
-  {
-    id: "habit-makes-relationship-feel-most-20261116",
-    topic: "connection",
-    label: "Connection",
-    title: "Which habit makes your relationship feel most secure?",
-    description: "Vote on the everyday habit that makes love feel most secure, from quick repairs after conflict to being predictably there in small things.",
-    intro: "Secure relationships are not lucky; they are maintained. This poll asks which habit does the most to make your relationship feel like a safe base.",
-    related: ["after-breakup-someone-who-went-20261116", "date-night-mood"],
-    options: ["Reliable daily check-ins", "Repairing quickly after conflict", "Encouraging each other's independence", "Being predictable in small things"]
-  },
-  {
-    id: "after-breakup-someone-who-went-20261116",
-    topic: "relationships",
-    label: "Relationships",
-    title: "After a breakup with someone who went quiet, what do you find yourself wondering most?",
-    description: "Vote on the question that keeps circling after a breakup with someone who went quiet, and see how many others are stuck on the same wondering.",
-    intro: "When an emotionally distant partner ends a relationship, the silence can feel louder than the breakup itself. This poll asks which question keeps circling for you.",
-    related: ["habit-makes-relationship-feel-most-20261116", "date-night-mood"],
-    options: ["Do they miss me at all", "Why they went so quiet", "How to stop checking their socials", "How to trust the next person"]
-=======
     related: ["date-night-mood", "connection-ritual"],
     options: ["Booked weeks in advance", "Decided that morning", "A standing weekly night, planned later", "Spontaneous, whenever the evening opens up"]
   },
@@ -742,7 +612,6 @@ window.COUPLE_POLL_DATA = [
     intro: "No travel budget, no PTO left, but the need for a break is real. This poll asks what makes home feel like a hotel.",
     related: ["date-night-mood", "connection-ritual"],
     options: ["Phones on airplane mode from Friday 6 pm", "Sleep in a different room or swap sides", "Zero chores: paper plates, takeout, laundry banned", "A theme: Paris night, cabin vibes, spa weekend"]
->>>>>>> Stashed changes
   },
 ];
 
