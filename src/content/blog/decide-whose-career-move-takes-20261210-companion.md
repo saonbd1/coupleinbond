@@ -23,6 +23,8 @@ draft: false
 keywords: ["How do you decide whose career move takes priority?", "relationships advice", "couple relationships ideas"]
 tags: ["How do you decide whose career move takes priority?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/decide-whose-career-move-takes-20261210-companion-cover.jpg"
+coverImageAlt: "Cover artwork for When Two Careers Pull in Different Directions"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Couples fight about the city, the salary, the commute.</li><li>Define the good life you are both building so a move can be measured against it.</li><li>A fair rule: the partner who stays put gets a named concession, not a vague promise.</li></ul></div>

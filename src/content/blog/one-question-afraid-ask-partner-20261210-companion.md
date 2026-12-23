@@ -23,6 +23,8 @@ draft: false
 keywords: ["What is the one question you are afraid to ask your partner?", "connection advice", "couple connection ideas"]
 tags: ["What is the one question you are afraid to ask your partner?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/one-question-afraid-ask-partner-20261210-companion-cover.jpg"
+coverImageAlt: "Cover artwork for The Question You Are Not Asking Is the One Shaping Your Relationship"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>You do not ask because you fear the answer.</li><li>Pick a calm moment, not a charged one. Say: there is something I have been wondering..</li><li>A gentle rule: frame the question as curiosity, not accusation. What I wonder is... beats Why do you never...</li></ul></div>

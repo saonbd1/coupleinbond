@@ -23,6 +23,8 @@ draft: false
 keywords: ["How do you repair after a fight that had no winner?", "relationships advice", "couple relationships ideas"]
 tags: ["How do you repair after a fight that had no winner?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/repair-after-fight-that-had-20261210-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How to Repair After a Fight That Solved Nothing"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The fight about the dishes was never about the dishes.</li><li>The two-minute hug: no words, just contact, until both nervous systems settle.</li><li>A gentle rule: repair within the hour, or name the time you will repair. The stall is what damages.</li></ul></div>

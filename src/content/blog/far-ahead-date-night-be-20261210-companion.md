@@ -23,6 +23,8 @@ draft: false
 keywords: ["How far ahead should date night be planned?", "date night advice", "couple date night ideas"]
 tags: ["How far ahead should date night be planned?", "date night advice", "couple date night ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/far-ahead-date-night-be-20261210-companion-cover.jpg"
+coverImageAlt: "Cover artwork for How Much Notice Does Date Night Really Need"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The reason a booked date survives and an improvised one usually does not is that a week quietly expands to fill every available evening.</li><li>Booked weeks ahead: reliable, but it can become an event to prepare for.</li><li>A fair rule: decide the date early and the activity late. Fixed evening, open content.</li></ul></div>

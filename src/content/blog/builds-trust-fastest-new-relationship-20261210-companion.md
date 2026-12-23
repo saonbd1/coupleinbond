@@ -23,6 +23,8 @@ draft: false
 keywords: ["What builds trust fastest in a new relationship?", "relationships advice", "couple relationships ideas"]
 tags: ["What builds trust fastest in a new relationship?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/builds-trust-fastest-new-relationship-20261210-companion-cover.jpg"
+coverImageAlt: "Cover artwork for What Builds Trust Fastest in a New Relationship"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Nobody decides to trust a partner after one grand speech.</li><li>Keep every small promise for thirty days straight.</li><li>A gentle rule: under-promise and over-deliver. Reliability in small things predicts honesty in big ones.</li></ul></div>

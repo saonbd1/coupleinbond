@@ -23,6 +23,8 @@ draft: false
 keywords: ["When did you last learn something new about your partner?", "connection advice", "couple connection ideas"]
 tags: ["When did you last learn something new about your partner?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/last-learn-something-new-about-20261210-companion-cover.jpg"
+coverImageAlt: "Cover artwork for Why Couples Stop Learning Each Other and How to Start Again"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Nobody decides to stop being curious.</li><li>What is a belief you held five years ago that you have completely changed.</li><li>A gentle rule: trade one assumption for one real question every evening. The map of each other is never finished.</li></ul></div>

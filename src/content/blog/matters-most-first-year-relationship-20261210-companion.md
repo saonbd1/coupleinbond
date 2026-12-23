@@ -23,6 +23,8 @@ draft: false
 keywords: ["What matters most in the first year of a relationship?", "relationships advice", "couple relationships ideas"]
 tags: ["What matters most in the first year of a relationship?", "relationships advice", "couple relationships ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/matters-most-first-year-relationship-20261210-companion-cover.jpg"
+coverImageAlt: "Cover artwork for What Matters Most in the First Year Together"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>New couples love decorating the relationship: trips, photos, milestones.</li><li>Practice honest communication about needs, not just feelings.</li><li>A gentle rule: say the uncomfortable thing early and kindly. Small honesty now prevents big resentment later.</li></ul></div>

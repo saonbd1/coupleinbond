@@ -23,6 +23,8 @@ draft: false
 keywords: ["What does it mean to really listen to your partner?", "connection advice", "couple connection ideas"]
 tags: ["What does it mean to really listen to your partner?", "connection advice", "couple connection ideas"]
 asideHtml: ""
+coverImage: "/assets/blog/mean-really-listen-partner-20261210-companion-cover.jpg"
+coverImageAlt: "Cover artwork for What Real Listening Looks Like in a Relationship"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Your brain wants to solve, soothe, or steer.</li><li>Paraphrase their point before you add yours: so what I am hearing is....</li><li>A gentle rule: the first sentence out of your mouth after they finish should not contain the word I.</li></ul></div>
