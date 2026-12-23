@@ -6,8 +6,8 @@ intro: "Two careers, one shared life. This poll asks how couples navigate the mo
 topic: "Relationships"
 slug: "decide-whose-career-move-takes-20261210"
 listOrder: 56
-ogImage: "https://couplein.bond/assets/polls-hero-illustration.png"
-ogImageAlt: "Hands placing colorful relationship poll cards into a ballot box"
+ogImage: "https://couplein.bond/assets/polls/decide-whose-career-move-takes-20261210-share.jpg"
+ogImageAlt: "Share card for the relationship poll: How do you decide whose career move takes priority?"
 companionHref: "../blog-posts/decide-whose-career-move-takes-20261210-companion.html"
 companionTitle: "When Two Careers Pull in Different Directions"
 options: ["Map it together: values, timeline, trade-offs", "Take turns: this move yours, next move mine", "The higher earner leads, the other adapts", "Remote-first so nobody has to choose"]

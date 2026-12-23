@@ -6,7 +6,7 @@ window.COUPLE_POLL_DATA = [
     title: "What kind of date night sounds best this week?",
     description: "A quick date-night poll for couples deciding whether to stay in, go out, or make room for a little spontaneity.",
     intro: "Date night does not need to be elaborate to feel meaningful. This poll is a small prompt for noticing what kind of energy you both want this week.",
-    related: ["makes-staycation-feel-like-real-20261210", "best-low-effort-date-night-20261210"],
+    related: ["last-learn-something-new-about-20261224", "makes-staycation-feel-like-real-20261210"],
     options: ["A cozy night at home", "An unplanned adventure", "A long dinner and good conversation", "A little of everything"]
   },
   {
@@ -16,7 +16,7 @@ window.COUPLE_POLL_DATA = [
     title: "What helps two people feel most connected?",
     description: "Vote on the everyday relationship habits that help couples feel close, understood, and emotionally present.",
     intro: "Connection can grow through grand gestures, but it is often shaped by ordinary moments. Use this poll to compare the small things that matter to you.",
-    related: ["makes-staycation-feel-like-real-20261210", "best-low-effort-date-night-20261210"],
+    related: ["last-learn-something-new-about-20261224", "makes-staycation-feel-like-real-20261210"],
     options: ["Small acts of care", "Uninterrupted conversation", "Shared goals", "Laughing together"]
   },
   {
@@ -612,6 +612,16 @@ window.COUPLE_POLL_DATA = [
     intro: "No travel budget, no PTO left, but the need for a break is real. This poll asks what makes home feel like a hotel.",
     related: ["date-night-mood", "connection-ritual"],
     options: ["Phones on airplane mode from Friday 6 pm", "Sleep in a different room or swap sides", "Zero chores: paper plates, takeout, laundry banned", "A theme: Paris night, cabin vibes, spa weekend"]
+  },
+  {
+    id: "last-learn-something-new-about-20261224",
+    topic: "connection",
+    label: "Connection",
+    title: "When did you last learn something new about your partner?",
+    description: "Vote on the moment that reminded you there is always more to discover.",
+    intro: "Curiosity is the antidote to taking each other for granted. This poll asks when the last genuine surprise arrived.",
+    related: ["date-night-mood", "connection-ritual"],
+    options: ["During a random Tuesday conversation", "On a trip that changed the rhythm", "Through a friend or family story", "I cannot remember, and that worries me"]
   },
 ];
 

@@ -6,8 +6,8 @@ intro: "Curiosity is the antidote to taking each other for granted. This poll as
 topic: "Connection"
 slug: "last-learn-something-new-about-20261210"
 listOrder: 62
-ogImage: "https://couplein.bond/assets/polls-hero-illustration.png"
-ogImageAlt: "Hands placing colorful relationship poll cards into a ballot box"
+ogImage: "https://couplein.bond/assets/polls/last-learn-something-new-about-20261210-share.jpg"
+ogImageAlt: "Share card for the relationship poll: When did you last learn something new about your partner?"
 companionHref: "../blog-posts/last-learn-something-new-about-20261210-companion.html"
 companionTitle: "Why Couples Stop Learning Each Other and How to Start Again"
 options: ["During a random Tuesday conversation", "On a trip that changed the rhythm", "Through a friend or family story", "I cannot remember, and that worries me"]

@@ -6,8 +6,8 @@ intro: "Some people want a party. Some want silence. Most want to be known. This
 topic: "Seasonal"
 slug: "want-be-celebrated-birthday-inside-20261210"
 listOrder: 61
-ogImage: "https://couplein.bond/assets/polls-hero-illustration.png"
-ogImageAlt: "Hands placing colorful relationship poll cards into a ballot box"
+ogImage: "https://couplein.bond/assets/polls/want-be-celebrated-birthday-inside-20261210-share.jpg"
+ogImageAlt: "Share card for the relationship poll: How do you want to be celebrated on your birthday inside the relationship?"
 companionHref: "../blog-posts/want-be-celebrated-birthday-inside-20261210-companion.html"
 companionTitle: "How to Celebrate Your Partner's Birthday the Way They Actually Want"
 options: ["A day designed around my favorite things", "One meaningful gift, zero fanfare", "The partner handles all logistics so I decide nothing", "A handwritten letter and an ordinary Tuesday"]

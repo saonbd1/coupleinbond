@@ -6,8 +6,8 @@ intro: "Energy is low, calendar is full, but the relationship needs a deposit. T
 topic: "Date night"
 slug: "best-low-effort-date-night-20261210"
 listOrder: 66
-ogImage: "https://couplein.bond/assets/polls-hero-illustration.png"
-ogImageAlt: "Hands placing colorful relationship poll cards into a ballot box"
+ogImage: "https://couplein.bond/assets/polls/best-low-effort-date-night-20261210-share.jpg"
+ogImageAlt: "Share card for the relationship poll: What is the best low-effort date night that still feels special?"
 companionHref: "../blog-posts/best-low-effort-date-night-20261210-companion.html"
 companionTitle: "Low-Effort Date Nights That Actually Feel Like Dates"
 options: ["Takeout on the floor with a blanket fort", "Walk the neighborhood with one coffee each", "Twenty questions by candlelight, no phones", "Re-watch the movie from your first date"]

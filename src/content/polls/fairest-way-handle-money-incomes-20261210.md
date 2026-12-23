@@ -6,8 +6,8 @@ intro: "Different paychecks, shared life. This poll compares the money systems t
 topic: "Relationships"
 slug: "fairest-way-handle-money-incomes-20261210"
 listOrder: 57
-ogImage: "https://couplein.bond/assets/polls-hero-illustration.png"
-ogImageAlt: "Hands placing colorful relationship poll cards into a ballot box"
+ogImage: "https://couplein.bond/assets/polls/fairest-way-handle-money-incomes-20261210-share.jpg"
+ogImageAlt: "Share card for the relationship poll: What is the fairest way to handle money when incomes are unequal?"
 companionHref: "../blog-posts/fairest-way-handle-money-incomes-20261210-companion.html"
 companionTitle: "How to Split Money Fairly When Incomes Are Not Equal"
 options: ["Proportional to income: same percentage, different dollars", "Joint pot, personal allowance each", "Split essentials evenly, discretionary by earner", "One pot, full transparency, no allowances"]

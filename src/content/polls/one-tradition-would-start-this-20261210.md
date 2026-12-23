@@ -6,8 +6,8 @@ intro: "Traditions are not inherited. They are chosen. This poll asks which new 
 topic: "Seasonal"
 slug: "one-tradition-would-start-this-20261210"
 listOrder: 60
-ogImage: "https://couplein.bond/assets/polls-hero-illustration.png"
-ogImageAlt: "Hands placing colorful relationship poll cards into a ballot box"
+ogImage: "https://couplein.bond/assets/polls/one-tradition-would-start-this-20261210-share.jpg"
+ogImageAlt: "Share card for the relationship poll: What is the one tradition you would start this year if you could?"
 companionHref: "../blog-posts/one-tradition-would-start-this-20261210-companion.html"
 companionTitle: "How to Invent a Tradition That Actually Sticks"
 options: ["Annual letter exchange on New Year's Eve", "Monthly first-day-of-month breakfast out", "Quarterly relationship retreat, one night away", "Weekly Sunday question: what went well, what needs work"]
