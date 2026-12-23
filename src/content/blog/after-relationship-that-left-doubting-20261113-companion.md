@@ -25,7 +25,6 @@ tags: ["After a relationship that left you doubting yourself, what helps you reb
 asideHtml: ""
 coverImageAlt: "Cover artwork for How to Heal After a Toxic Relationship: You Weren't Imagining It"
 coverImage: "/assets/blog/after-relationship-that-left-doubting-20261113-companion-cover.jpg"
-coverImageAlt: "Cover artwork for How to Heal After a Toxic Relationship: You Weren't Imagining It"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A damaging relationship often trains you out of your own perceptions: you learn to doubt what you saw, to explain away what you felt, and to treat your needs as the problem.</li><li>Keep every small promise you make to yourself for thirty days.</li><li>A gentle rule: your memory of the relationship is allowed to be the official record. You lived it.</li></ul></div>

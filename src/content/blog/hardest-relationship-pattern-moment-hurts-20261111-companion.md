@@ -25,7 +25,6 @@ tags: ["In your hardest relationship pattern, which moment hurts the most?", "re
 asideHtml: ""
 coverImageAlt: "Cover artwork for The Anxious-Avoidant Push-Pull Cycle, and the Exits Couples Keep Missing"
 coverImage: "/assets/blog/hardest-relationship-pattern-moment-hurts-20261111-companion-cover.jpg"
-coverImageAlt: "Cover artwork for The Anxious-Avoidant Push-Pull Cycle, and the Exits Couples Keep Missing"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>In a push-pull pattern, two nervous systems recover from conflict at different speeds and in different directions.</li><li>Agree on a pause length, so space is promised rather than indefinite.</li><li>A gentle rule: name the cycle, not the partner. We are in it again lands softer than you always do this.</li></ul></div>

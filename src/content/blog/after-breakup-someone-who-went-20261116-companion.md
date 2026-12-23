@@ -25,7 +25,6 @@ tags: ["After a breakup with someone who went quiet, what do you find yourself w
 asideHtml: ""
 coverImageAlt: "Cover artwork for Do Avoidants Miss You After a Breakup? What the Silence Won't Tell You"
 coverImage: "/assets/blog/after-breakup-someone-who-went-20261116-companion-cover.jpg"
-coverImageAlt: "Cover artwork for Do Avoidants Miss You After a Breakup? What the Silence Won't Tell You"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Some people process the end of a relationship by talking about it, and some process it by going inward and staying there.</li><li>Write the question down once, then stop re-answering it in your head.</li><li>A gentle rule: stop treating their silence as evidence. It is an absence of information, not information itself.</li></ul></div>

@@ -25,7 +25,6 @@ tags: ["What is the one thing your partner does that makes you feel chosen?", "c
 asideHtml: ""
 coverImageAlt: "Cover artwork for The Quiet Proof You Are Still the One They Would Choose"
 coverImage: "/assets/blog/one-thing-partner-that-makes-20261210-companion-cover.jpg"
-coverImageAlt: "Cover artwork for The Quiet Proof You Are Still the One They Would Choose"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Love is the feeling; chosen is the action.</li><li>Send one saw-this-thought-of-you message with zero agenda.</li><li>A gentle rule: the proof that lands is the one you did not have to perform. Do the thing you already do, and do it on purpose this week.</li></ul></div>

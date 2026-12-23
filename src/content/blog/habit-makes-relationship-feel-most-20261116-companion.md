@@ -25,7 +25,6 @@ tags: ["Which habit makes your relationship feel most secure?", "connection advi
 asideHtml: ""
 coverImageAlt: "Cover artwork for Secure Attachment Is Not a Type. It's a Maintenance Schedule"
 coverImage: "/assets/blog/habit-makes-relationship-feel-most-20261116-companion-cover.jpg"
-coverImageAlt: "Cover artwork for Secure Attachment Is Not a Type. It's a Maintenance Schedule"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Attachment research often gets read as a horoscope: anxious, avoidant, secure, and your type explains everything.</li><li>A brief daily check-in that survives busy weeks.</li><li>A gentle rule: predictability is romance in work clothes. It just does not photograph as well.</li></ul></div>

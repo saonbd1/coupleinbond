@@ -25,7 +25,6 @@ tags: ["What makes a staycation feel like a real getaway?", "date night advice",
 asideHtml: ""
 coverImageAlt: "Cover artwork for How to Make a Staycation Feel Like a Vacation"
 coverImage: "/assets/blog/makes-staycation-feel-like-real-20261210-companion-cover.jpg"
-coverImageAlt: "Cover artwork for How to Make a Staycation Feel Like a Vacation"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A hotel works because someone else makes the bed, the phone does not ring, and the mini-bar is a permission slip.</li><li>Airplane mode: charging station in the hallway, emergencies only.</li><li>A gentle rule: if you would not do it in a hotel, you do not do it on staycation.</li></ul></div>

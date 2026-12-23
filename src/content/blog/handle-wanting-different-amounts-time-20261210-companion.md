@@ -25,7 +25,6 @@ tags: ["How do you handle wanting different amounts of time apart?", "relationsh
 asideHtml: ""
 coverImageAlt: "Cover artwork for When One Partner Needs More Space Than the Other"
 coverImage: "/assets/blog/handle-wanting-different-amounts-time-20261210-companion-cover.jpg"
-coverImageAlt: "Cover artwork for When One Partner Needs More Space Than the Other"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The person who needs an afternoon alone is not the person who loves less, and the two things are almost unrelated.</li><li>A fixed solo block each week, agreed in advance and defended by both.</li><li>A gentle rule: name the reason for the space the first time you take it, because an unexplained afternoon alone gets a story attached to it.</li></ul></div>

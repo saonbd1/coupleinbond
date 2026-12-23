@@ -25,7 +25,6 @@ tags: ["What is the one tradition you would start this year if you could?", "sea
 asideHtml: ""
 coverImageAlt: "Cover artwork for How to Invent a Tradition That Actually Sticks"
 coverImage: "/assets/blog/one-tradition-would-start-this-20261210-companion-cover.jpg"
-coverImageAlt: "Cover artwork for How to Invent a Tradition That Actually Sticks"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Inherited traditions carry weight.</li><li>Write the first letter tonight: what I loved this year, what I want next year.</li><li>A gentle rule: the tradition survives if it feels like a gift, not a chore. If it feels like a chore, change it.</li></ul></div>

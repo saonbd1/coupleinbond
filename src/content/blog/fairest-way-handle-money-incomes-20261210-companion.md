@@ -25,7 +25,6 @@ tags: ["What is the fairest way to handle money when incomes are unequal?", "rel
 asideHtml: ""
 coverImageAlt: "Cover artwork for How to Split Money Fairly When Incomes Are Not Equal"
 coverImage: "/assets/blog/fairest-way-handle-money-incomes-20261210-companion-cover.jpg"
-coverImageAlt: "Cover artwork for How to Split Money Fairly When Incomes Are Not Equal"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A fifty-fifty split on rent when one earns triple is not fair.</li><li>Proportional: each contributes the same percent of take-home to shared expenses.</li><li>A gentle rule: the non-financial labor (planning, parenting, emotional load) gets a line item in the budget review.</li></ul></div>

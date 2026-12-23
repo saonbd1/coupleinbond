@@ -25,7 +25,6 @@ tags: ["How do you want to be celebrated on your birthday inside the relationshi
 asideHtml: ""
 coverImageAlt: "Cover artwork for How to Celebrate Your Partner's Birthday the Way They Actually Want"
 coverImage: "/assets/blog/want-be-celebrated-birthday-inside-20261210-companion-cover.jpg"
-coverImageAlt: "Cover artwork for How to Celebrate Your Partner's Birthday the Way They Actually Want"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The surprise party for the introvert is not a gift.</li><li>Designed day: favorite breakfast, favorite walk, favorite meal, favorite people.</li><li>A gentle rule: ask what they want six weeks out. Execute what they said. The surprise is in the details, not the structure.</li></ul></div>

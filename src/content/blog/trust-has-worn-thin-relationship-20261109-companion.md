@@ -25,7 +25,6 @@ tags: ["When trust has worn thin in a relationship, what restores it fastest?", 
 asideHtml: ""
 coverImageAlt: "Cover artwork for How to Rebuild Trust After Distance, One Unglamorous Kept Promise at a Time"
 coverImage: "/assets/blog/trust-has-worn-thin-relationship-20261109-companion-cover.jpg"
-coverImageAlt: "Cover artwork for How to Rebuild Trust After Distance, One Unglamorous Kept Promise at a Time"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>After a long stretch of distance, words move faster than belief.</li><li>Name the pattern that created the distance, out loud, together.</li><li>A gentle rule: make fewer promises and keep every one of them. Reliability at small scale is what scales.</li></ul></div>

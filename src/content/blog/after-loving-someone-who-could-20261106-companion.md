@@ -25,7 +25,6 @@ tags: ["After loving someone who could not open up, what helps you feel safe aga
 asideHtml: ""
 coverImageAlt: "Cover artwork for When Calm Feels Suspicious: Healing After Emotional Unavailability"
 coverImage: "/assets/blog/after-loving-someone-who-could-20261106-companion-cover.jpg"
-coverImageAlt: "Cover artwork for When Calm Feels Suspicious: Healing After Emotional Unavailability"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>A relationship with an emotionally unavailable person trains a specific reflex: you learn to lower your expectations of being known, to celebrate crumbs of openness, and to read small gestures as enormous ones.</li><li>Let a good person&#x27;s consistency be unremarkable instead of analyzing it.</li><li>A gentle rule: availability is not a red flag. If calm feels boring, that is the old training talking.</li></ul></div>

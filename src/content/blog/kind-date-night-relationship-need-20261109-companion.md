@@ -25,7 +25,6 @@ tags: ["What kind of date night does your relationship need right now?", "date n
 asideHtml: ""
 coverImageAlt: "Cover artwork for Date Night Ideas by Deficit: Novelty, Comfort, Play, or Depth?"
 coverImage: "/assets/blog/kind-date-night-relationship-need-20261109-companion-cover.jpg"
-coverImageAlt: "Cover artwork for Date Night Ideas by Deficit: Novelty, Comfort, Play, or Depth?"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Couples tend to default to one style of date night and then wonder why it stops working.</li><li>Novelty: a cuisine neither of you has tried, or a neighborhood you do not know.</li><li>A gentle rule: rotate the four types instead of repeating the favorite. Variety is the maintenance plan.</li></ul></div>

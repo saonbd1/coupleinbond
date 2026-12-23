@@ -25,7 +25,6 @@ tags: ["What is the best low-effort date night that still feels special?", "date
 asideHtml: ""
 coverImageAlt: "Cover artwork for Low-Effort Date Nights That Actually Feel Like Dates"
 coverImage: "/assets/blog/best-low-effort-date-night-20261210-companion-cover.jpg"
-coverImageAlt: "Cover artwork for Low-Effort Date Nights That Actually Feel Like Dates"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The blanket fort wins because it changes the room without leaving the house.</li><li>Blanket fort: cushions, fairy lights, takeout on a tray.</li><li>A gentle rule: the date starts when the phones go in the drawer, not when the food arrives.</li></ul></div>

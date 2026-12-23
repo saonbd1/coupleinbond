@@ -25,7 +25,6 @@ tags: ["What does unconditional love mean to you?", "connection advice", "couple
 asideHtml: ""
 coverImageAlt: "Cover artwork for Unconditional Love Is Not Unconditional Tolerance: Devotion With a Spine"
 coverImage: "/assets/blog/unconditional-love-mean-20261111-companion-cover.jpg"
-coverImageAlt: "Cover artwork for Unconditional Love Is Not Unconditional Tolerance: Devotion With a Spine"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>The healthiest couples separate two things that get blurred in romantic films.</li><li>Neither person uses the word forever to end a discussion.</li><li>A gentle rule: love the person unconditionally, hold the behavior to conditions. The person is not the behavior.</li></ul></div>

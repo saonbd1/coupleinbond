@@ -25,7 +25,6 @@ tags: ["When you and your partner feel like roommates, what brings the warmth ba
 asideHtml: ""
 coverImageAlt: "Cover artwork for Roommate Syndrome: How to Reconnect Emotionally When Love Runs on Logistics"
 coverImage: "/assets/blog/partner-feel-like-roommates-brings-20261113-companion-cover.jpg"
-coverImageAlt: "Cover artwork for Roommate Syndrome: How to Reconnect Emotionally When Love Runs on Logistics"
 ---
 
 <div class="article-callout key-takeaways"><strong>Key Takeaways</strong><ul><li>Most couples who feel like roommates are not broken; they are optimized.</li><li>One daily question that cannot be answered with yes or fine.</li><li>A gentle rule: fifteen undistracted minutes a day beats one planned deep talk a month.</li></ul></div>
