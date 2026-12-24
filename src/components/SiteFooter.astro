@@ -54,5 +54,72 @@ const tools: Array<{ href: string; label: string }> = [
   </div>
 </footer>
 
-<!-- BrosAI support widget (chat.saonbd.bond) -->
+<!-- Chat button (visible on mobile; desktop hides it via CSS) -->
+<div class="chat-placeholder" aria-label="Open chat">
+  <button class="chat-placeholder-btn chat-btn" aria-pressed="false" aria-controls="chat-box">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="10"/>
+      <line x1="12" y1="8" x2="12" y2="12"/>
+      <line x1="12" y1="16" x2="12.01" y2="16"/>
+    </svg>
+  </button>
+</div>
+
+<!-- Chat box (hidden by default, toggled by button) -->
+<div id="chat-box" class="chat-box" aria-label="Chat with support">
+  <button class="chat-close" aria-label="Close chat">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="current" stroke-width="2">
+      <line x1="18" y1="6" x2="6" y2="18"/>
+      <line x1="6" y1="6" x2="18" y2="18"/>
+    </svg>
+  </button>
+  <div class="chat-header">
+    <div class="chat-avatar">S</div>
+    <div class="chat-title">Support</div>
+  </div>
+  <div class="chat-messages" role="region" aria-label="Chat messages">
+    <!-- Messages inserted by widget.js -->
+  </div>
+  <div class="chat-input">
+    <input type="text" placeholder="Type a message..." />
+    <button type="button">Send</button>
+  </div>
+</div>
+
+<!-- Keep the BrosAI widget embed (it may add its own UI) -->
 <script is:inline src="https://chat.saonbd.bond/widget.js" data-site="couplein" async></script>
+
+<script>
+  // Mobile-first chat toggle
+  (function () {
+    const button = document.querySelector('.chat-placeholder-btn');
+    const chatBox = document.getElementById('chat-box');
+    if (!button || !chatBox) return;
+
+    let isOpen = false;
+
+    button.addEventListener('click', function () {
+      isOpen = !isOpen;
+      chatBox.classList.toggle('open', isOpen);
+      button.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close on esc
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && isOpen) {
+        isOpen = false;
+        chatBox.classList.remove('open');
+        button.setAttribute('aria-expanded', false);
+      }
+    });
+
+    // Close when clicking outside
+    document.addEventListener('click', function (e) {
+      if (e.target === chatBox || e.target.closest('.chat-close')) {
+        isOpen = false;
+        chatBox.classList.remove('open');
+        button.setAttribute('aria-expanded', false);
+      }
+    });
+  })();
+</script>
