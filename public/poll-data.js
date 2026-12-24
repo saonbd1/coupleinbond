@@ -6,7 +6,7 @@ window.COUPLE_POLL_DATA = [
     title: "What kind of date night sounds best this week?",
     description: "A quick date-night poll for couples deciding whether to stay in, go out, or make room for a little spontaneity.",
     intro: "Date night does not need to be elaborate to feel meaningful. This poll is a small prompt for noticing what kind of energy you both want this week.",
-    related: ["last-learn-something-new-about-20261224", "makes-staycation-feel-like-real-20261210"],
+    related: ["fairest-way-handle-money-incomes-20261225", "last-learn-something-new-about-20261224"],
     options: ["A cozy night at home", "An unplanned adventure", "A long dinner and good conversation", "A little of everything"]
   },
   {
@@ -16,7 +16,7 @@ window.COUPLE_POLL_DATA = [
     title: "What helps two people feel most connected?",
     description: "Vote on the everyday relationship habits that help couples feel close, understood, and emotionally present.",
     intro: "Connection can grow through grand gestures, but it is often shaped by ordinary moments. Use this poll to compare the small things that matter to you.",
-    related: ["last-learn-something-new-about-20261224", "makes-staycation-feel-like-real-20261210"],
+    related: ["fairest-way-handle-money-incomes-20261225", "last-learn-something-new-about-20261224"],
     options: ["Small acts of care", "Uninterrupted conversation", "Shared goals", "Laughing together"]
   },
   {
@@ -622,6 +622,26 @@ window.COUPLE_POLL_DATA = [
     intro: "Curiosity is the antidote to taking each other for granted. This poll asks when the last genuine surprise arrived.",
     related: ["date-night-mood", "connection-ritual"],
     options: ["During a random Tuesday conversation", "On a trip that changed the rhythm", "Through a friend or family story", "I cannot remember, and that worries me"]
+  },
+  {
+    id: "fairest-way-handle-money-incomes-20261225",
+    topic: "relationships",
+    label: "Relationships",
+    title: "What is the fairest way to handle money when incomes are unequal?",
+    description: "Vote on the system that keeps both partners feeling like equal stakeholders.",
+    intro: "Different paychecks, shared life. This poll compares the money systems that prevent resentment from compounding.",
+    related: ["best-low-effort-date-night-20261225", "date-night-mood"],
+    options: ["Proportional to income: same percentage, different dollars", "Joint pot, personal allowance each", "Split essentials evenly, discretionary by earner", "One pot, full transparency, no allowances"]
+  },
+  {
+    id: "best-low-effort-date-night-20261225",
+    topic: "date-night",
+    label: "Date night",
+    title: "What is the best low-effort date night that still feels special?",
+    description: "Vote on the date that delivers maximum connection for minimum logistics.",
+    intro: "Energy is low, calendar is full, but the relationship needs a deposit. This poll asks which easy date actually lands.",
+    related: ["fairest-way-handle-money-incomes-20261225", "date-night-mood"],
+    options: ["Takeout on the floor with a blanket fort", "Walk the neighborhood with one coffee each", "Twenty questions by candlelight, no phones", "Re-watch the movie from your first date"]
   },
 ];
 
