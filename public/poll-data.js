@@ -6,7 +6,7 @@ window.COUPLE_POLL_DATA = [
     title: "What kind of date night sounds best this week?",
     description: "A quick date-night poll for couples deciding whether to stay in, go out, or make room for a little spontaneity.",
     intro: "Date night does not need to be elaborate to feel meaningful. This poll is a small prompt for noticing what kind of energy you both want this week.",
-    related: ["fairest-way-handle-money-incomes-20261225", "last-learn-something-new-about-20261224"],
+    related: ["makes-staycation-feel-like-real-20261228", "fairest-way-handle-money-incomes-20261225"],
     options: ["A cozy night at home", "An unplanned adventure", "A long dinner and good conversation", "A little of everything"]
   },
   {
@@ -16,7 +16,7 @@ window.COUPLE_POLL_DATA = [
     title: "What helps two people feel most connected?",
     description: "Vote on the everyday relationship habits that help couples feel close, understood, and emotionally present.",
     intro: "Connection can grow through grand gestures, but it is often shaped by ordinary moments. Use this poll to compare the small things that matter to you.",
-    related: ["fairest-way-handle-money-incomes-20261225", "last-learn-something-new-about-20261224"],
+    related: ["makes-staycation-feel-like-real-20261228", "fairest-way-handle-money-incomes-20261225"],
     options: ["Small acts of care", "Uninterrupted conversation", "Shared goals", "Laughing together"]
   },
   {
@@ -642,6 +642,26 @@ window.COUPLE_POLL_DATA = [
     intro: "Energy is low, calendar is full, but the relationship needs a deposit. This poll asks which easy date actually lands.",
     related: ["fairest-way-handle-money-incomes-20261225", "date-night-mood"],
     options: ["Takeout on the floor with a blanket fort", "Walk the neighborhood with one coffee each", "Twenty questions by candlelight, no phones", "Re-watch the movie from your first date"]
+  },
+  {
+    id: "makes-staycation-feel-like-real-20261228",
+    topic: "date-night",
+    label: "Date night",
+    title: "What makes a staycation feel like a real getaway?",
+    description: "Vote on the boundary that turns a weekend at home into a weekend away.",
+    intro: "No travel budget, no PTO left, but the need for a break is real. This poll asks what makes home feel like a hotel.",
+    related: ["one-thing-partner-that-makes-20261228", "date-night-mood"],
+    options: ["Phones on airplane mode from Friday 6 pm", "Sleep in a different room or swap sides", "Zero chores: paper plates, takeout, laundry banned", "A theme: Paris night, cabin vibes, spa weekend"]
+  },
+  {
+    id: "one-thing-partner-that-makes-20261228",
+    topic: "connection",
+    label: "Connection",
+    title: "What is the one thing your partner does that makes you feel chosen?",
+    description: "Vote on the small proof that says you are still the one they would pick today.",
+    intro: "Feeling chosen is quieter than feeling loved, and it lands deeper. This poll asks which everyday gesture proves you are still the pick.",
+    related: ["makes-staycation-feel-like-real-20261228", "date-night-mood"],
+    options: ["A text that says saw this thought of you", "Choosing your show even when tired", "Saving the last bite for you", "Introducing you with pride"]
   },
 ];
 
