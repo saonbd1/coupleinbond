@@ -6,7 +6,7 @@ window.COUPLE_POLL_DATA = [
     title: "What kind of date night sounds best this week?",
     description: "A quick date-night poll for couples deciding whether to stay in, go out, or make room for a little spontaneity.",
     intro: "Date night does not need to be elaborate to feel meaningful. This poll is a small prompt for noticing what kind of energy you both want this week.",
-    related: ["makes-staycation-feel-like-real-20261228", "fairest-way-handle-money-incomes-20261225"],
+    related: ["life-gets-hard-first-thing-20261230", "makes-staycation-feel-like-real-20261228"],
     options: ["A cozy night at home", "An unplanned adventure", "A long dinner and good conversation", "A little of everything"]
   },
   {
@@ -16,7 +16,7 @@ window.COUPLE_POLL_DATA = [
     title: "What helps two people feel most connected?",
     description: "Vote on the everyday relationship habits that help couples feel close, understood, and emotionally present.",
     intro: "Connection can grow through grand gestures, but it is often shaped by ordinary moments. Use this poll to compare the small things that matter to you.",
-    related: ["makes-staycation-feel-like-real-20261228", "fairest-way-handle-money-incomes-20261225"],
+    related: ["life-gets-hard-first-thing-20261230", "makes-staycation-feel-like-real-20261228"],
     options: ["Small acts of care", "Uninterrupted conversation", "Shared goals", "Laughing together"]
   },
   {
@@ -662,6 +662,26 @@ window.COUPLE_POLL_DATA = [
     intro: "Feeling chosen is quieter than feeling loved, and it lands deeper. This poll asks which everyday gesture proves you are still the pick.",
     related: ["makes-staycation-feel-like-real-20261228", "date-night-mood"],
     options: ["A text that says saw this thought of you", "Choosing your show even when tired", "Saving the last bite for you", "Introducing you with pride"]
+  },
+  {
+    id: "life-gets-hard-first-thing-20261230",
+    topic: "relationships",
+    label: "Relationships",
+    title: "When life gets hard, what is the first thing you need from your partner?",
+    description: "Vote on the support that anchors you when the world shakes.",
+    intro: "Crisis reveals the partnership. This poll asks what support actually holds when everything else is falling.",
+    related: ["want-be-celebrated-birthday-inside-20261230", "date-night-mood"],
+    options: ["Steady presence: you are here, not fixing", "Action orientation: handle the logistics so I do not have to", "Emotional containment: you hold the panic so I can breathe", "Perspective: remind me of what is true and what is noise"]
+  },
+  {
+    id: "want-be-celebrated-birthday-inside-20261230",
+    topic: "seasonal",
+    label: "Seasonal",
+    title: "How do you want to be celebrated on your birthday inside the relationship?",
+    description: "Vote on the birthday love language that makes the day feel like yours.",
+    intro: "Some people want a party. Some want silence. Most want to be known. This poll asks what celebration actually lands.",
+    related: ["life-gets-hard-first-thing-20261230", "date-night-mood"],
+    options: ["A day designed around my favorite things", "One meaningful gift, zero fanfare", "The partner handles all logistics so I decide nothing", "A handwritten letter and an ordinary Tuesday"]
   },
 ];
 
