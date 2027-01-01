@@ -6,7 +6,7 @@ window.COUPLE_POLL_DATA = [
     title: "What kind of date night sounds best this week?",
     description: "A quick date-night poll for couples deciding whether to stay in, go out, or make room for a little spontaneity.",
     intro: "Date night does not need to be elaborate to feel meaningful. This poll is a small prompt for noticing what kind of energy you both want this week.",
-    related: ["life-gets-hard-first-thing-20261230", "makes-staycation-feel-like-real-20261228"],
+    related: ["one-tradition-would-start-this-20270101", "life-gets-hard-first-thing-20261230"],
     options: ["A cozy night at home", "An unplanned adventure", "A long dinner and good conversation", "A little of everything"]
   },
   {
@@ -16,7 +16,7 @@ window.COUPLE_POLL_DATA = [
     title: "What helps two people feel most connected?",
     description: "Vote on the everyday relationship habits that help couples feel close, understood, and emotionally present.",
     intro: "Connection can grow through grand gestures, but it is often shaped by ordinary moments. Use this poll to compare the small things that matter to you.",
-    related: ["life-gets-hard-first-thing-20261230", "makes-staycation-feel-like-real-20261228"],
+    related: ["one-tradition-would-start-this-20270101", "life-gets-hard-first-thing-20261230"],
     options: ["Small acts of care", "Uninterrupted conversation", "Shared goals", "Laughing together"]
   },
   {
@@ -682,6 +682,26 @@ window.COUPLE_POLL_DATA = [
     intro: "Some people want a party. Some want silence. Most want to be known. This poll asks what celebration actually lands.",
     related: ["life-gets-hard-first-thing-20261230", "date-night-mood"],
     options: ["A day designed around my favorite things", "One meaningful gift, zero fanfare", "The partner handles all logistics so I decide nothing", "A handwritten letter and an ordinary Tuesday"]
+  },
+  {
+    id: "one-tradition-would-start-this-20270101",
+    topic: "seasonal",
+    label: "Seasonal",
+    title: "What is the one tradition you would start this year if you could?",
+    description: "Vote on the new ritual that would make the season feel like yours.",
+    intro: "Traditions are not inherited. They are chosen. This poll asks which new ritual couples would invent for themselves.",
+    related: ["decide-whose-career-move-takes-20270101", "date-night-mood"],
+    options: ["Annual letter exchange on New Year's Eve", "Monthly first-day-of-month breakfast out", "Quarterly relationship retreat, one night away", "Weekly Sunday question: what went well, what needs work"]
+  },
+  {
+    id: "decide-whose-career-move-takes-20270101",
+    topic: "relationships",
+    label: "Relationships",
+    title: "How do you decide whose career move takes priority?",
+    description: "Vote on the framework couples use when ambition pulls in different directions.",
+    intro: "Two careers, one shared life. This poll asks how couples navigate the move that helps one and disrupts the other.",
+    related: ["one-tradition-would-start-this-20270101", "date-night-mood"],
+    options: ["Map it together: values, timeline, trade-offs", "Take turns: this move yours, next move mine", "The higher earner leads, the other adapts", "Remote-first so nobody has to choose"]
   },
 ];
 
